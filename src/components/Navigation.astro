@@ -12,21 +12,19 @@ const t = getLang(lang);
             <Picture src="/simon.webp" alt="Simon logo" width={26} height={40} formats={['avif', 'webp']} />
         </a>
     </div>
-    <input class="hamburger-checkbox" type="checkbox" id="hamburger-icon" aria-hidden="true">
-
-    <label for="hamburger-icon" class="hamburger" role="button" tabindex="0" aria-controls="nav-links" aria-expanded="false" aria-label="Menu">
-        <svg class="mobileMenuIcon hamburger-open" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+    <button type="button" class="hamburger" popovertarget="nav-links" aria-controls="nav-links" aria-label="Menu">
+        <svg class="mobileMenuIcon hamburger-open" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
             <line x1="3" y1="6" x2="21" y2="6" stroke-width="2" stroke-linecap="round"/>
             <line x1="3" y1="12" x2="21" y2="12" stroke-width="2" stroke-linecap="round"/>
             <line x1="3" y1="18" x2="21" y2="18" stroke-width="2" stroke-linecap="round"/>
         </svg>
-        <svg class="mobileMenuIcon hamburger-close" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-label="close">
+        <svg class="mobileMenuIcon hamburger-close" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
             <line x1="18" y1="6" x2="6" y2="18" stroke-width="2" stroke-linecap="round"/>
             <line x1="6" y1="6" x2="18" y2="18" stroke-width="2" stroke-linecap="round"/>
         </svg>
-    </label>
+    </button>
 
-    <div id="nav-links" class="nav-links">
+    <div id="nav-links" class="nav-links" popover>
         <a href=`/${lang}/#blog`>{t.nav.blog}</a>
         <a href=`/${lang}/#bio`>{t.nav.about}</a>
         <a href=`/${lang}/#projects`>{t.nav.projects}</a>
@@ -106,32 +104,38 @@ const t = getLang(lang);
 		color: currentColor;
 	}
 
-	.hamburger-checkbox {
+	.hamburger-close {
 		display: none;
 	}
 
-	/* checkbox + label + nav: works even if JS is disabled */
-	#hamburger-icon:checked + .hamburger .hamburger-open {
+	/* Native popover: the button gets real button semantics + aria-expanded,
+	   and the menu still opens/closes without JS (Esc and tap-outside close it too). */
+	.nav:has(.nav-links:popover-open) .hamburger-open {
 		display: none;
 	}
 
-    .hamburger-close {
-        display: none;
-    }
-
-	#hamburger-icon:checked + .hamburger .hamburger-close {
+	.nav:has(.nav-links:popover-open) .hamburger-close {
 		display: block;
-	}
-
-	#hamburger-icon:checked + .hamburger + .nav-links {
-		display: block;
-		margin-top: 3rem;
-		animation: unfold 0.6s ease-out;
 	}
 
 @media screen and (min-width: 800px) {
 	.hamburger {
 		display: none;
+	}
+
+	/* On desktop the links are always visible: undo the UA popover styles */
+	nav .nav-links {
+		display: block;
+		position: static;
+		inset: auto;
+		width: auto;
+		height: auto;
+		margin: 0;
+		padding: 0;
+		border: none;
+		background: transparent;
+		color: inherit;
+		overflow: visible;
 	}
 }
 
@@ -141,10 +145,20 @@ const t = getLang(lang);
 		opacity: 0.95;
 		border-bottom: 1px solid rgba(255, 255, 255, .6);
 	}
-	nav .nav-links {
-		display: none;
-		margin: auto;
-		transform: translateX(-3rem);
+
+	nav .nav-links:popover-open {
+		/* top layer: absolute = relative to the document, so it sits right under the header */
+		position: absolute;
+		inset: calc(5rem + 1px) 0 auto 0;
+		width: 100%;
+		margin: 0;
+		padding: 0 2rem 1rem;
+		border: none;
+		border-bottom: 1px solid rgba(255, 255, 255, .6);
+		background-color: var(--main-bg-color);
+		background-image: linear-gradient(to left, var(--darkest-blue), var(--main-bg-color));
+		color: var(--soft-white);
+		animation: unfold 0.6s ease-out;
 	}
 
 	nav .nav-links a {
@@ -155,9 +169,6 @@ const t = getLang(lang);
 	nav .nav-links a:last-of-type {
 		border-bottom: none;
 	}
-
-	/* Using the checkbox + label pattern ensures the mobile menu works even when JS is disabled.
-	   JS is only used to keep aria-expanded in sync and enable Enter/Space activation for the label. */
 
 	@keyframes unfold {
 		0% {
@@ -171,38 +182,14 @@ const t = getLang(lang);
 </style>
 
 <script>
-    window.addEventListener('load', () => {
-        const checkbox = document.querySelector('#hamburger-icon') as HTMLInputElement | null;
-        const toggle = document.querySelector('.hamburger') as HTMLElement | null;
+    // Progressive enhancement only: close the menu after following an in-page link.
+    const navLinks = document.querySelector('#nav-links') as HTMLElement | null;
+    const closeMenu = () => {
+        if (navLinks?.matches(':popover-open')) navLinks.hidePopover();
+    };
 
-        if (!checkbox || !toggle) return;
-
-        const syncAria = () => {
-            toggle.setAttribute('aria-expanded', String(checkbox.checked));
-        };
-
-        syncAria();
-        checkbox.addEventListener('change', syncAria);
-
-        toggle.addEventListener('keydown', (event) => {
-            if (event.key === 'Enter') {
-                event.preventDefault();
-                checkbox.click();
-            }
-        });
-
-        // Close on clicking a nav link
-        document.querySelector('#nav-links')?.addEventListener('click', (e) => {
-            if (e.target instanceof Element && e.target.tagName === 'A') {
-                checkbox.checked = false;
-                syncAria();
-            }
-        });
-
-        // Close on hash navigation
-        window.addEventListener('hashchange', () => {
-            checkbox.checked = false;
-            syncAria();
-        });
+    navLinks?.addEventListener('click', (e) => {
+        if (e.target instanceof Element && e.target.closest('a')) closeMenu();
     });
+    window.addEventListener('hashchange', closeMenu);
 </script>
