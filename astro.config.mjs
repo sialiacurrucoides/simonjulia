@@ -25,8 +25,20 @@ markdown: {
   // Shiki highlights tokens with inline `style="color:..."` attributes, which
   // CSP hash/nonce sources can't cover (they only apply to <style> elements,
   // not style attributes). Prism highlights via CSS classes instead, so a
-  // self-hosted stylesheet (see Layout.astro) handles it without 'unsafe-hashes'.
+  // self-hosted stylesheet (src/styles/prism-theme.css, imported by
+  // MarkdownLayout.astro) handles it without 'unsafe-hashes'.
   syntaxHighlight: 'prism',
+},
+image: {
+  // Lets <Image format="webp"> rasterize SVG sources (used for the LCP
+  // digital garden illustration, whose blur filters are costly to paint).
+  // Safe here: only our own local SVGs are processed, at build time.
+  dangerouslyProcessSVG: true,
+},
+build: {
+  // The site's CSS is small (~5 KB per page): inline it so it doesn't block
+  // first render. Astro's CSP feature hashes these <style> blocks automatically.
+  inlineStylesheets: 'always',
 },
 security: {
     csp: {

@@ -4,6 +4,7 @@ export default {
     blog: "Digitális kert",
     about: "Rólam",
     projects: "Projektek",
+    sqlQuiz: "SQL-kvíz",
   },
   digitalGarden: {
     definition: "A digitális kert folyamatosan fejlődő jegyzetek, ötletek és források nemlineáris gyűjteménye. Abban különbözik a blogoktól, hogy kevésbé szervezett, és idővel változhat, akárcsak egy kert.",

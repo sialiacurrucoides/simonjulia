@@ -40,8 +40,11 @@ const tags = lang === "hu" ? tagsHU : tagsEN;
                 <Image 
                     src={digitalGardenImage} 
                     alt="A digital garden" 
-                    class="digital-garden-image" 
-                    sizes="(max-width: 800px) 100vw, 300px"
+                    class="digital-garden-image"
+                    width={300}
+                    densities={[1, 2, 3]}
+                    format="webp"
+                    quality={90}
                     loading="eager"
                     fetchpriority="high"
                 />
