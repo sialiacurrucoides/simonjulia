@@ -62,7 +62,7 @@ const Icon = iconList.get(slug);
 
 <li><a class="post-link" href={`/${lang}/blog/${slug}`}>
    <div class="title-section">
-    <div class="icon-container">
+    <div class="icon-container" aria-hidden="true">
         {Icon && <Icon />}
     </div>
     {title}
