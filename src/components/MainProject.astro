@@ -62,7 +62,7 @@ const slideLabel = (current: number) =>
             alt={k.imageAlt}
             formats={["avif", "webp"]}
             widths={[360, 560, KasszyImage.width]}
-            sizes="(max-width: 800px) 90vw, 460px"
+            sizes="(max-width: 800px) min(90vw, 320px), 360px"
             loading="lazy"
             decoding="async"
         />
@@ -126,9 +126,12 @@ const slideLabel = (current: number) =>
     .mp-media {
         grid-area: media;
         align-self: center;
+        justify-self: center;
+        width: 100%;
+        max-width: 360px;
         border-radius: 12px;
         overflow: hidden;
-        background: #050b0b;
+        background: #091513;
         box-shadow:
             0 10px 25px rgba(0, 0, 0, 0.25),
             0 3px 8px rgba(0, 0, 0, 0.15);
@@ -325,7 +328,7 @@ const slideLabel = (current: number) =>
 
         .mp-media {
             width: 100%;
-            max-width: 420px;
+            max-width: 320px;
             justify-self: center;
         }
 
