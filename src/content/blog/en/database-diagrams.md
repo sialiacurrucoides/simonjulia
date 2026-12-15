@@ -6,7 +6,10 @@ tags: ["backend", "db"]
 ---
 
 <figure class="diagram2">
-  <img src="/diagramDBS.webp" alt="Example of an entity relationship diagram from the DBSchema application" loading="lazy" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="/diagramDBS_mobile.webp" />
+    <img src="/diagramDBS.webp" alt="Example of an entity relationship diagram from the DBSchema application" loading="lazy" />
+  </picture>
   <figcaption>Example of an entity relationship diagram from the DBSchema application</figcaption>
 </figure>
 
@@ -50,7 +53,10 @@ A popular tool is draw.io, mainly because it is free and easily integrates with 
 It is fast to work with, but it does not provide database-specific assistance and cannot export the result as SQL. Another downside for some projects is that it is an online tool, which means less control over data security compared to downloadable, offline solutions.
 
 <figure class="diagram">
-  <img src="/diagram2.webp" alt="Example of an entity relationship diagram from app.diagrams.net (Draw.io)" loading="lazy" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="/diagram2_mobile.webp" />
+    <img src="/diagram2.webp" alt="Example of an entity relationship diagram from app.diagrams.net (Draw.io)" loading="lazy" />
+  </picture>
   <figcaption>Example of an entity relationship diagram from app.diagrams.net (formerly Draw.io)</figcaption>
 </figure>
 

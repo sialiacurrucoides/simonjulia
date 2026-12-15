@@ -5,7 +5,10 @@ date: 2026-04-08
 tags: ["backend", "db"]
 ---
 <figure class="diagram">
-  <img src="/diagramDBS.webp" alt="Entity relationship diagram példa a DBSchema applikációból" loading="lazy"/>
+  <picture>
+    <source media="(max-width: 600px)" srcset="/diagramDBS_mobile.webp" />
+    <img src="/diagramDBS.webp" alt="Entity relationship diagram példa a DBSchema applikációból" loading="lazy"/>
+  </picture>
   <figcaption>Entitáskapcsolati diagram példa a DBSchema applikációból</figcaption>
 </figure>
 
@@ -44,7 +47,10 @@ Nagyon sokféle eszköz érhető már el, amelyek különböznek komplexitásukb
 <br>
 Népszerű eszköz a draw.io, mivel ingyenes és könnyen integrálható dokumentációt szolgáló szoftverekbe (pl. Confluence). Előre definiált formákat kínál, amelyek folyamatábrák gyors elkészítését segítik. Adatbázis specifikusak a "Entity Relation" elemek, amelyek ERD építésére használhatóak. Gyorsan lehet velük dolgozni, de nem tartalmaznak adatbázis specifikus segítséget és nem is lehet a végeredményt SQL-ként exportálni. Szintén hátrány lehet néhány esetben, hogy online eszközről van szó. Így kisebb a kontroll az adatbiztonság fölött, mint egy letölthető, offline eszköz esetében.  
 <figure class="diagram2">
-  <img src="/diagram2.webp" alt="Entity relationship diagram példa az app.diagrams.net-ről (Draw.io)" loading="lazy" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="/diagram2_mobile.webp" />
+    <img src="/diagram2.webp" alt="Entity relationship diagram példa az app.diagrams.net-ről (Draw.io)" loading="lazy" />
+  </picture>
   <figcaption>Entitáskapcsolati diagram példa a app.diagrams.net-ről (korábban Draw.io)</figcaption>
 </figure>
 
