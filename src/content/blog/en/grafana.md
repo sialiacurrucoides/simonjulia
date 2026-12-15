@@ -6,11 +6,13 @@ tags: ["backend", "DevOps"]
 ---
 
 <figure class="diagram3 grafanaDiagram">
-  <picture>
-    <source media="(max-width: 600px)" srcset="/grafana_dashboard_mobile.webp" />
-    <img src="/grafana_dashboard.webp" alt="Grafana panelek" width="900" height="339" loading="lazy" />
-  </picture>
-  <figcaption>Grafana panelek</figcaption>
+  <a href="/grafana_dashboard.webp" target="_blank" rel="noopener" aria-label="Grafana panels, full size (opens in a new tab)">
+    <picture>
+      <source media="(max-width: 600px)" srcset="/grafana_dashboard_mobile.webp" />
+      <img src="/grafana_dashboard.webp" alt="Grafana panels" width="900" height="339" loading="lazy" />
+    </picture>
+  </a>
+  <figcaption>Grafana panels (click to enlarge)</figcaption>
 </figure>
 
 <br>

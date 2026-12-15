@@ -145,6 +145,17 @@ h4 {
   }
 }
 
+/* The screenshot links to its full-size version. */
+.grafanaDiagram a {
+  display: block;
+  cursor: zoom-in;
+}
+
+.grafanaDiagram a:focus-visible {
+  outline: 3px solid var(--main-bg-color-lightest);
+  outline-offset: -3px;
+}
+
 /* Wrap tables in posts with this: a table wider than the screen scrolls on its own. */
 .table-scroll {
   overflow-x: auto;
