@@ -34,7 +34,7 @@ UI strings are not handled by content collections — they live in `src/i18n/en.
 
 ### Blog content
 
-Blog posts are an Astro content collection defined in `src/content.config.ts` (schema: `title`, `description`, `date`, `tags`). Posts live in `src/content/blog/en/*.md` and `src/content/blog/hu/*.md` — **same slug across both folders for translated pairs** (e.g. `mfa.md` exists in both `en/` and `hu/`). The collection entry `id` is `"<lang>/<slug>.md"`; routes split on `/` to recover `lang` and `slug`.
+Blog posts are an Astro content collection defined in `src/content.config.ts` (schema: `title`, `description`, `date`, optional `updated`, `tags`). Posts live in `src/content/blog/en/*.md` and `src/content/blog/hu/*.md` — **same slug across both folders for translated pairs** (e.g. `mfa.md` exists in both `en/` and `hu/`). The collection entry `id` is `"<lang>/<slug>.md"`; routes split on `/` to recover `lang` and `slug`.
 
 Posts render through `MarkdownLayout.astro`, which expects `frontmatter` (title/description/date/tags) and renders `<TagList>` plus the post body via `<slot />`.
 

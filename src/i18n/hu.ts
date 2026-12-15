@@ -85,6 +85,10 @@ export default {
       }
     },
   },
+  post: {
+    updated: "Frissítve:",
+    firstPublished: "Első megjelenés:",
+  },
   notFound: {
     heading: "Az oldal nem található",
     message: "Ez az oldal nem létezik, vagy átkerült máshová.",

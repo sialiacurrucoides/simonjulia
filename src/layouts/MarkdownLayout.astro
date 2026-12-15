@@ -1,18 +1,30 @@
 ---
 import TagList from '../components/TagList.astro';
+import { getLang } from '../i18n';
 import '../styles/prism-theme.css';
 
 const { frontmatter } = Astro.props;
 
-const { lang } = Astro.params;
+const { lang = "en" } = Astro.params;
+const t = getLang(lang);
 
-const date = frontmatter.date instanceof Date ? frontmatter.date : new Date(frontmatter.date);
+const { date, updated } = frontmatter;
 
-const formattedDate = new Date(date).toLocaleDateString(lang, { year: 'numeric', month: 'long', day: 'numeric' });
+const formatDate = (value: Date) => value.toLocaleDateString(lang, { year: 'numeric', month: 'long', day: 'numeric' });
+const isoDate = (value: Date) => value.toISOString().slice(0, 10);
 ---
 <div class="markdown-layout">
     <h1>{frontmatter.title}</h1>
-    <p class="date-of-creation">{formattedDate}</p>
+    <div class="dates">
+        {updated ? (
+            <>
+                <p>{t.post.updated} <time datetime={isoDate(updated)}>{formatDate(updated)}</time></p>
+                <p class="first-published">{t.post.firstPublished} <time datetime={isoDate(date)}>{formatDate(date)}</time></p>
+            </>
+        ) : (
+            <p><time datetime={isoDate(date)}>{formatDate(date)}</time></p>
+        )}
+    </div>
     <p class="description"><em>{frontmatter.description}</em></p>
 
     <TagList tags={frontmatter.tags}/>
@@ -29,10 +41,17 @@ const formattedDate = new Date(date).toLocaleDateString(lang, { year: 'numeric',
     padding: 2em;
   }
 
-  .date-of-creation {
+  .dates {
     font-style: italic;
     color: var(--main-bg-color);
-    margin-bottom: 0.5em;
+    margin-bottom: 1.25rem;
+  }
+
+  .first-published {
+    font-size: 0.8rem;
+    line-height: 1.2rem;
+    /* Lightest grey that keeps 4.5:1 contrast on the page background. */
+    color: #6e6e6e;
   }
 
   .description {

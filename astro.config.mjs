@@ -1,5 +1,5 @@
 // @ts-check
-import { rename, rmdir } from 'node:fs/promises';
+import { readFile, rename, rmdir } from 'node:fs/promises';
 import { defineConfig, fontProviders } from 'astro/config';
 
 import sitemap from "@astrojs/sitemap";
@@ -19,6 +19,20 @@ const localized404 = {
   },
 };
 
+/**
+ * Last modified date of a blog post, read from its frontmatter: `updated` if
+ * set, otherwise `date`. Content collections aren't available in this file.
+ * @param {string} lang
+ * @param {string} slug
+ */
+const getPostLastmod = async (lang, slug) => {
+  const post = await readFile(new URL(`./src/content/blog/${lang}/${slug}.md`, import.meta.url), 'utf-8');
+  const frontmatter = post.split('---')[1];
+  const getDate = (/** @type {string} */ key) =>
+    frontmatter.match(new RegExp(`^${key}:\\s*["']?(\\d{4}-\\d{2}-\\d{2})`, 'm'))?.[1];
+  return getDate('updated') ?? getDate('date');
+};
+
 // https://astro.build/config
 export default defineConfig({
   fonts: [
@@ -36,7 +50,17 @@ export default defineConfig({
       }
 ],
 site: 'https://simonjulia.hu/',
-integrations: [sitemap({ filter: (page) => !page.includes('/404') }), localized404],
+integrations: [
+  sitemap({
+    // The root URL only redirects to /en/.
+    filter: (page) => page !== 'https://simonjulia.hu/' && !page.includes('/404'),
+    serialize: async (item) => {
+      const [, lang, slug] = item.url.match(/\/(en|hu)\/blog\/([^/]+)\/$/) ?? [];
+      return slug ? { ...item, lastmod: await getPostLastmod(lang, slug) } : item;
+    },
+  }),
+  localized404,
+],
 markdown: {
   // Shiki highlights tokens with inline `style="color:..."` attributes, which
   // CSP hash/nonce sources can't cover (they only apply to <style> elements,

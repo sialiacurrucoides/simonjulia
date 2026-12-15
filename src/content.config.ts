@@ -7,6 +7,7 @@ const blogSchema = z.object({
   title: z.string(),
   description: z.string(),
   date: z.coerce.date(),
+  updated: z.coerce.date().optional(),
   tags: z.array(z.string())
 });
 

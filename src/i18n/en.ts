@@ -85,6 +85,10 @@ export default {
       }
     },
   },
+  post: {
+    updated: "Updated:",
+    firstPublished: "First published:",
+  },
   notFound: {
     heading: "Page not found",
     message: "This page doesn't exist or has moved.",
