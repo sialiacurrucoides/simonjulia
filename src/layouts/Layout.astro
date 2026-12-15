@@ -15,6 +15,11 @@ const t = getLang(lang);
 
 const pageTitle = title || "Simon Júlia - Web developer";
 const metaDescription = description || t.metaDescription;
+
+// Every /en/ page has a /hu/ counterpart at the same path, and vice versa.
+const localizedPath = Astro.url.pathname.match(/^\/(?:en|hu)(\/.*)?$/);
+const localizedUrl = (locale: string) =>
+  new URL(`/${locale}${localizedPath?.[1] ?? "/"}`, Astro.site).href;
 ---
 
 <html lang={lang}>
@@ -23,6 +28,13 @@ const metaDescription = description || t.metaDescription;
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{pageTitle}</title>
     <meta name="description" content={metaDescription} />
+    {localizedPath && (
+      <>
+        <link rel="alternate" hreflang="en" href={localizedUrl("en")} />
+        <link rel="alternate" hreflang="hu" href={localizedUrl("hu")} />
+        <link rel="alternate" hreflang="x-default" href={localizedUrl("en")} />
+      </>
+    )}
     <link rel="sitemap" href="/sitemap-index.xml" />
     <!-- favicon-->
     <link rel="shortcut icon" href="/favicon/simonJ.svg" type="image/x-icon">
