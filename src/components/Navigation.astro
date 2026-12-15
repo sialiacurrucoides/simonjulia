@@ -147,10 +147,12 @@ const t = getLang(lang);
 	}
 
 	nav .nav-links:popover-open {
-		/* top layer: absolute = relative to the document, so it sits right under the header */
-		position: absolute;
+		/* fixed like the header, so it opens right under it at any scroll position */
+		position: fixed;
 		inset: calc(5rem + 1px) 0 auto 0;
 		width: 100%;
+		/* on short screens (phone in landscape) the menu itself scrolls */
+		max-height: calc(100dvh - 5rem - 1px);
 		margin: 0;
 		padding: 0 2rem 1rem;
 		border: none;
