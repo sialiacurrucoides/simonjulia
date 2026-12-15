@@ -21,7 +21,7 @@ export async function getStaticPaths() {
 const { post } = Astro.props;
 const { Content } = await render(post);
 
-const lang = "en";
+const { lang } = Astro.params;
 ---
 <Layout lang={lang} description={post.data.description}>
   <MarkdownLayout frontmatter={post.data}>
