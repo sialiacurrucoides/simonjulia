@@ -2,6 +2,7 @@
 import { getLang } from "../i18n";
 import SimonJuliaImage from "../assets/Simon-Julia.png";
 import { Image } from "astro:assets";
+import LinkedInLink from "./LinkedInLink.astro";
 import SectionDivider from "./SectionDivider.astro";
 
 const { lang = "en" } = Astro.params;
@@ -18,10 +19,11 @@ const t = getLang(lang);
                 <p>{t.about.experience}</p>
                 <p>{t.about.choiceOfWeapon} <strong>Typescript</strong>, React (Library), Nestjs (Backend), Figma (Prototyping), SPSS/Matlab (data analysis), Anaconda-Spyder (ML)</p>
                 <p>{t.about.hobbies}</p>
+                <p><LinkedInLink lang={lang} /></p>
                 <br>
             </div>
             <div class="aboutPic">
-                <Image src={SimonJuliaImage} alt="Simon Júlia" width={163} height={201} />
+                <Image src={SimonJuliaImage} alt={t.author.name} width={163} height={201} />
             </div>
         </div>
     </section>

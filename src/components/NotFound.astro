@@ -3,10 +3,10 @@ import { getLang } from "../i18n";
 import Layout from "../layouts/Layout.astro";
 
 const { lang = "en" } = Astro.props;
-const t = getLang(lang).notFound;
+const { author, notFound: t } = getLang(lang);
 ---
 
-<Layout lang={lang} title={`${t.heading} | Simon Júlia`} description={t.message} noindex>
+<Layout lang={lang} title={`${t.heading} | ${author.name}`} description={t.message} noindex>
   <div class="inner-container not-found">
     <h1>{t.heading}</h1>
     <p>{t.message}</p>

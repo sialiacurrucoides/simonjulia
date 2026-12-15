@@ -23,7 +23,7 @@ export const GET: APIRoute = async ({ site }) => {
       .join('\n');
 
   const body = `\
-# Simon Júlia
+# ${getLang('en').author.name}
 
 > ${getLang('en').metaDescription} Articles on web development, databases, security and AI, plus portfolio projects. Every page is available in English (/en/) and Hungarian (/hu/).
 

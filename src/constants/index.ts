@@ -1,3 +1,5 @@
+export const LINKEDIN_URL = "https://www.linkedin.com/in/j%C3%BAlia-simon/";
+
     export const projects = [
         {
             laptopImg: "plastic3match-laptop.webp",

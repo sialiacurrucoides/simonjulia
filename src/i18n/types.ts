@@ -50,6 +50,11 @@ export type Translation = {
       features: Record<KasszyFeature, { title: string; description: string }>;
     };
   };
+  author: {
+    name: string;
+    alternateName: string;
+    jobTitle: string;
+  };
   post: {
     updated: string;
     firstPublished: string;

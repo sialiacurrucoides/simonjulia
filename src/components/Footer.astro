@@ -1,12 +1,14 @@
 ---
 import { getLang } from "../i18n";
 import DyslexicModeToggle from "./DyslexicModeToggle.astro";
+import LinkedInLink from "./LinkedInLink.astro";
 
 const { lang = "en" } = Astro.props;
 const t = getLang(lang);
 ---
 <footer>
     <DyslexicModeToggle lang={lang} />
+    <p class="profile"><LinkedInLink lang={lang} /></p>
     <p class="copyright">{t.footer.copyright}</p>
 </footer>
 
@@ -18,8 +20,13 @@ const t = getLang(lang);
         margin-top: auto;
     }
 
+    .profile {
+        text-align: center;
+        padding-top: 2rem;
+    }
+
     .copyright {
         text-align: center;
-        padding: 2rem 1rem 1rem;;
+        padding: 1rem;
     }
 </style>

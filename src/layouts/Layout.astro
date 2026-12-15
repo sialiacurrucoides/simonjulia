@@ -9,9 +9,10 @@ interface Props {
   title?: string;
   description?: string;
   noindex?: boolean;
+  structuredData?: object;
 }
 
-const { lang = "en", title, description, noindex = false } = Astro.props as Props;
+const { lang = "en", title, description, noindex = false, structuredData } = Astro.props as Props;
 const t = getLang(lang);
 
 const pageTitle = title || t.metaTitle;
@@ -37,6 +38,9 @@ const localizedUrl = (locale: string) =>
         <link rel="alternate" hreflang="hu" href={localizedUrl("hu")} />
         <link rel="alternate" hreflang="x-default" href={localizedUrl("en")} />
       </>
+    )}
+    {structuredData && (
+      <script is:inline type="application/ld+json" set:html={JSON.stringify(structuredData).replaceAll("<", "\\u003c")} />
     )}
     <link rel="sitemap" href="/sitemap-index.xml" />
     <!-- favicon-->

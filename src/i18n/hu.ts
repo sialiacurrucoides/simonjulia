@@ -85,6 +85,11 @@ export default {
       }
     },
   },
+  author: {
+    name: "Simon Júlia",
+    alternateName: "Júlia Simon",
+    jobTitle: "Webfejlesztő",
+  },
   post: {
     updated: "Frissítve:",
     firstPublished: "Első megjelenés:",

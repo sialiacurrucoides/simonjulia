@@ -1,6 +1,6 @@
 export default {
-  metaTitle: "Simon Júlia - Web developer",
-  tagMetaTitle: "Posts about {tag} | Simon Júlia",
+  metaTitle: "Júlia Simon - Web developer",
+  tagMetaTitle: "Posts about {tag} | Júlia Simon",
   metaDescription: "The personal website of web developer Júlia Simon.",
   nav: {
     blog: "Digital garden",
@@ -85,6 +85,11 @@ export default {
       }
     },
   },
+  author: {
+    name: "Júlia Simon",
+    alternateName: "Simon Júlia",
+    jobTitle: "Web developer",
+  },
   post: {
     updated: "Updated:",
     firstPublished: "First published:",
@@ -103,7 +108,7 @@ export default {
     settings: "Settings"
   },
   sqlQuiz: {
-    metaTitle: "SQL Quiz | Simon Júlia - Web developer",
+    metaTitle: "SQL Quiz | Júlia Simon - Web developer",
     metaDescription: "Test your PostgreSQL knowledge with a free interactive quiz across beginner, intermediate and expert levels.",
     heading: "PostgreSQL SQL Quiz",
     intro: "Pick a difficulty level to start a 15-question quiz on PostgreSQL. Learn the right mental models, keywords and gotchas so you can confidently review a PR with queries.",

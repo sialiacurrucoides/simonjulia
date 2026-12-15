@@ -2,6 +2,8 @@
 import { getCollection, render } from "astro:content";
 import Layout from "../../../layouts/Layout.astro";
 import MarkdownLayout from "../../../layouts/MarkdownLayout.astro";
+import { getLang } from "../../../i18n";
+import { getPostStructuredData } from "../../../structuredData";
 
 export const prerender = true;
 
@@ -23,7 +25,12 @@ const { Content } = await render(post);
 
 const { lang } = Astro.params;
 ---
-<Layout lang={lang} title={`${post.data.title} | Simon Júlia`} description={post.data.description}>
+<Layout
+  lang={lang}
+  title={`${post.data.title} | ${getLang(lang).author.name}`}
+  description={post.data.description}
+  structuredData={getPostStructuredData(post, Astro.url, Astro.site!)}
+>
   <MarkdownLayout frontmatter={post.data}>
     <Content />
   </MarkdownLayout>
