@@ -64,7 +64,7 @@ export default {
         },
         backup: {
           title: "Napi mentés",
-          description: "Az adatokról minden nap automatikus biztonsági mentés készül."
+          description: "Az adatokról mindennap automatikus biztonsági mentés készül."
         },
         encryption: {
           title: "Titkosított összegek",
