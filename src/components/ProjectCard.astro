@@ -163,11 +163,17 @@ const description = descriptionsList.get(project.shortTitle) || project.descript
         .projectCard {
             margin-top: 2.2rem;
             display: block;
-            width: 90vw;
+            width: 100%;
         }
 
         .projectCard .laptop {
-            width: 90vw;
+            width: calc(100% - 1rem); /* minus the borders */
+        }
+
+        .projectCard .laptop img {
+            height: 16rem;
+            object-fit: cover;
+            object-position: top;
         }
     }
 
