@@ -5,9 +5,11 @@ import type { KasszyFeature } from "../i18n/types";
 import KasszyImage from "../assets/projects/kasszy.png";
 import ShieldCheckIcon from "../assets/icons/ShieldCheckIcon.astro";
 import OTPAuthIcon from "../assets/icons/OTPAuthIcon.astro";
+import MCPIcon from "../assets/icons/MCPIcon.astro";
 import WifiOffIcon from "../assets/icons/WifiOffIcon.astro";
 import BellIcon from "../assets/icons/BellIcon.astro";
 import RepeatIcon from "../assets/icons/RepeatIcon.astro";
+import PushIcon from "../assets/icons/PushIcon.astro";
 import DatabaseBackupIcon from "../assets/icons/DatabaseBackupIcon.astro";
 import LockIcon from "../assets/icons/LockIcon.astro";
 import UsersIcon from "../assets/icons/UsersIcon.astro";
@@ -26,9 +28,11 @@ const k = t.projects.kasszy;
 const features: { key: KasszyFeature; Icon: typeof ShieldCheckIcon }[] = [
     { key: "login", Icon: ShieldCheckIcon },
     { key: "passkey", Icon: OTPAuthIcon },
+    { key: "mcp", Icon: MCPIcon },
     { key: "offline", Icon: WifiOffIcon },
     { key: "realtime", Icon: BellIcon },
     { key: "recurring", Icon: RepeatIcon },
+    { key: "push", Icon: PushIcon },
     { key: "backup", Icon: DatabaseBackupIcon },
     { key: "encryption", Icon: LockIcon },
     { key: "sharing", Icon: UsersIcon },

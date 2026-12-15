@@ -42,17 +42,25 @@ export default {
           title: "Passkeys",
           description: "Face ID or fingerprint instead of a password: quicker to use and resistant to phishing."
         },
+        mcp: {
+          title: "Works with your AI assistant",
+          description: "Connect Claude or ChatGPT to Kasszy's MCP server, then just ask it to record a transaction or update your shopping list and pantry."
+        },
         offline: {
           title: "Offline shopping list",
           description: "Once the shopping list has loaded, it stays available in the shop, even without signal."
         },
         realtime: {
           title: "Live knowledge base badge",
-          description: "A badge updates in real time as soon as a new knowledge base article is published."
+          description: "A badge updates in real time as soon as a new knowledge base article is published. The knowledge base is currently available to admins only."
         },
         recurring: {
           title: "Recurring transactions",
           description: "Set up repeating bills and subscriptions. A scheduled job sends an in-app reminder the day before they are due."
+        },
+        push: {
+          title: "Opt-in push notifications",
+          description: "Switch on a daily reminder, a reminder for recurring transactions, or both. As long as you're signed in, they arrive even when the app is in the background."
         },
         backup: {
           title: "Daily backups",

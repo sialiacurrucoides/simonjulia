@@ -1,9 +1,11 @@
 export type KasszyFeature =
   | "login"
   | "passkey"
+  | "mcp"
   | "offline"
   | "realtime"
   | "recurring"
+  | "push"
   | "backup"
   | "encryption"
   | "sharing"

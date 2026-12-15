@@ -42,17 +42,25 @@ export default {
           title: "Passkey",
           description: "Jelszó helyett Face ID vagy ujjlenyomat: gyorsabb, és ellenáll az adathalászatnak."
         },
+        mcp: {
+          title: "AI-asszisztenssel is működik",
+          description: "Csatlakoztasd a Claude-ot vagy a ChatGPT-t a Kasszy MCP-szerveréhez, és kérésedre rögzíti a tranzakciókat, vagy frissíti a bevásárlólistát és a kamrát."
+        },
         offline: {
           title: "Offline bevásárlólista",
           description: "Ha egyszer betöltődött, a bevásárlólista a boltban térerő nélkül is elérhető."
         },
         realtime: {
           title: "Élő tudástárjelvény",
-          description: "Amint új tudástárcikk jelenik meg, a jelvény valós időben frissül."
+          description: "Amint új tudástárcikk jelenik meg, a jelvény valós időben frissül. A tudástár jelenleg csak az adminok számára érhető el."
         },
         recurring: {
           title: "Ismétlődő tranzakciók",
           description: "Állítsd be a rendszeres számlákat és előfizetéseket. Egy ütemezett feladat küld alkalmazáson belüli emlékeztetőt az esedékesség előtti napon."
+        },
+        push: {
+          title: "Választható push értesítések",
+          description: "Külön kapcsolhatod be a napi emlékeztetőt és az ismétlődő tranzakciók emlékeztetőjét. Ha be vagy jelentkezve, akkor is megérkeznek, amikor az alkalmazás a háttérben fut."
         },
         backup: {
           title: "Napi mentés",
