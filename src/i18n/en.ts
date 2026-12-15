@@ -27,6 +27,7 @@ export default {
       eyebrow: "Featured project",
       tagline: "A PWA for everyday household finances: transactions, shopping list and pantry in one place.",
       cta: "Try Kasszy",
+      learnMore: "More about Kasszy",
       newTab: "(opens in a new tab)",
       imageAlt: "Kasszy login screen with Face ID, Google and email sign-in options",
       carouselLabel: "Kasszy features",

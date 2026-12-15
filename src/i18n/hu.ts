@@ -27,6 +27,7 @@ export default {
       eyebrow: "Kiemelt projekt",
       tagline: "PWA a háztartás mindennapi pénzügyeihez: tranzakciók, bevásárlólista és kamra egy helyen.",
       cta: "Kasszy kipróbálása",
+      learnMore: "Bővebben a Kasszyról",
       newTab: "(új lapon nyílik meg)",
       imageAlt: "A Kasszy bejelentkező képernyője Face ID-s, Google-os és e-mailes belépéssel",
       carouselLabel: "A Kasszy funkciói",

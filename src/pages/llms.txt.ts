@@ -32,7 +32,7 @@ export const GET: APIRoute = async ({ site }) => {
 - [Home (English)](${url('/en/')}): blog index, about me and projects
 - [Home (Hungarian)](${url('/hu/')}): the same in Hungarian
 - [PostgreSQL quiz](${url('/en/sql-quiz')}): interactive quiz at beginner, intermediate and expert levels
-- [Kasszy](https://app.kasszy.com/): personal budgeting and household app built by the author
+- [Kasszy](https://kasszy.com/en): personal budgeting and household app built by the author
 
 ## Blog (English)
 

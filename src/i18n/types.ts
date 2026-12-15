@@ -43,6 +43,7 @@ export type Translation = {
       eyebrow: string;
       tagline: string;
       cta: string;
+      learnMore: string;
       newTab: string;
       imageAlt: string;
       carouselLabel: string;

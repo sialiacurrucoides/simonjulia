@@ -19,6 +19,10 @@ import UploadIcon from "../assets/icons/UploadIcon.astro";
 import ChartIcon from "../assets/icons/ChartIcon.astro";
 
 const KASSZY_URL = "https://app.kasszy.com/login?mode=register";
+const KASSZY_LANDING_URLS: Record<string, string> = {
+    en: "https://kasszy.com/en",
+    hu: "https://kasszy.com/",
+};
 
 const { lang = "en" } = Astro.props;
 const t = getLang(lang);
@@ -52,11 +56,11 @@ const slideLabel = (current: number) =>
     <header class="mp-header">
         <p class="eyebrow">{k.eyebrow}</p>
         <h3 id="kasszy-title">Kasszy</h3>
-        <p class="tagline">{k.tagline}</p>
+        <p class="tagline">
+            {k.tagline} <a class="learn-more" href={KASSZY_LANDING_URLS[lang]} target="_blank" rel="noopener noreferrer">{k.learnMore} <span class="visually-hidden">{k.newTab}</span></a>
+        </p>
         <a class="cta" href={KASSZY_URL} target="_blank" rel="noopener noreferrer">
-            {k.cta}
-            <span aria-hidden="true">↗</span>
-            <span class="visually-hidden">{k.newTab}</span>
+            {k.cta} <span class="visually-hidden">{k.newTab}</span>
         </a>
     </header>
 
@@ -171,10 +175,16 @@ const slideLabel = (current: number) =>
         margin-bottom: 1.25rem;
     }
 
+    .learn-more {
+        text-underline-offset: 0.2em;
+    }
+
+    .learn-more:hover {
+        color: var(--main-bg-color-light);
+    }
+
     .cta {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.5rem;
+        display: inline-block;
         padding: 0.5rem 1.25rem;
         border-radius: var(--border-radius);
         background: var(--main-bg-color);
@@ -189,6 +199,7 @@ const slideLabel = (current: number) =>
     }
 
     .cta:focus-visible,
+    .learn-more:focus-visible,
     .track:focus-visible,
     .nav-button:focus-visible {
         outline: 2px solid var(--accent);
