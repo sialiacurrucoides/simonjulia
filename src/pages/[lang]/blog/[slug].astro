@@ -23,7 +23,7 @@ const { Content } = await render(post);
 
 const { lang } = Astro.params;
 ---
-<Layout lang={lang} description={post.data.description}>
+<Layout lang={lang} title={`${post.data.title} | Simon Júlia`} description={post.data.description}>
   <MarkdownLayout frontmatter={post.data}>
     <Content />
   </MarkdownLayout>

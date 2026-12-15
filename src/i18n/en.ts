@@ -1,4 +1,6 @@
 export default {
+  metaTitle: "Simon Júlia - Web developer",
+  tagMetaTitle: "Posts about {tag} | Simon Júlia",
   metaDescription: "The personal website of web developer Júlia Simon.",
   nav: {
     blog: "Digital garden",

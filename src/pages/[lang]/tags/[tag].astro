@@ -2,6 +2,7 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
 import PostLinkItem from '../../../components/PostLinkItem.astro';
 import Layout from '../../../layouts/Layout.astro';
+import { getLang } from '../../../i18n';
 
 const { tag, lang } = Astro.params;
 
@@ -29,9 +30,10 @@ export async function getStaticPaths(): Promise<{ params: { tag: string, lang: s
 }
 
 const { posts } = Astro.props;
+const title = getLang(lang).tagMetaTitle.replace('{tag}', tag);
 
 ---
-<Layout lang={lang}>
+<Layout lang={lang} title={title}>
   <h1 class="tag-title">{tag}</h1>
   <ul class="post-list">
     {posts.map((article) => <PostLinkItem title={article.data.title} date={article.data.date} slug={article.id.split('/')[1].replace(".md", "")} lang={lang} />)}

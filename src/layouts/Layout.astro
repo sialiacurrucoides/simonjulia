@@ -13,7 +13,7 @@ interface Props {
 const { lang = "en", title, description } = Astro.props as Props;
 const t = getLang(lang);
 
-const pageTitle = title || "Simon Júlia - Web developer";
+const pageTitle = title || t.metaTitle;
 const metaDescription = description || t.metaDescription;
 
 // Every /en/ page has a /hu/ counterpart at the same path, and vice versa.

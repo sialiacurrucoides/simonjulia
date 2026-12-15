@@ -1,4 +1,6 @@
 export default {
+  metaTitle: "Simon Júlia - Webfejlesztő",
+  tagMetaTitle: "Bejegyzések: {tag} | Simon Júlia",
   metaDescription: "Simon Júlia webfejlesztő",
   nav: {
     blog: "Digitális kert",

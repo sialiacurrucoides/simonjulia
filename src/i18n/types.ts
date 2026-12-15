@@ -13,6 +13,8 @@ export type KasszyFeature =
   | "stats";
 
 export type Translation = {
+  metaTitle: string;
+  tagMetaTitle: string;
   metaDescription: string;
   nav: {
     blog: string;
