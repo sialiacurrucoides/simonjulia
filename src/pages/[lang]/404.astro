@@ -1,0 +1,14 @@
+---
+import NotFound from "../../components/NotFound.astro";
+
+export function getStaticPaths() {
+  return [
+    { params: { lang: "en" } },
+    { params: { lang: "hu" } }
+  ];
+}
+
+const { lang } = Astro.params;
+---
+
+<NotFound lang={lang} />

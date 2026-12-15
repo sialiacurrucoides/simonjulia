@@ -8,9 +8,10 @@ interface Props {
   lang?: string;
   title?: string;
   description?: string;
+  noindex?: boolean;
 }
 
-const { lang = "en", title, description } = Astro.props as Props;
+const { lang = "en", title, description, noindex = false } = Astro.props as Props;
 const t = getLang(lang);
 
 const pageTitle = title || t.metaTitle;
@@ -28,7 +29,8 @@ const localizedUrl = (locale: string) =>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>{pageTitle}</title>
     <meta name="description" content={metaDescription} />
-    {localizedPath && (
+    {noindex && <meta name="robots" content="noindex" />}
+    {!noindex && localizedPath && (
       <>
         <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href} />
         <link rel="alternate" hreflang="en" href={localizedUrl("en")} />

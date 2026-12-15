@@ -1,0 +1,9 @@
+---
+import NotFound from "../components/NotFound.astro";
+
+// In production this only serves URLs outside /en/ and /hu/, which have their
+// own 404 pages. The dev server uses it for every missing URL.
+const lang = /^\/hu(\/|$)/.test(Astro.url.pathname) ? "hu" : "en";
+---
+
+<NotFound lang={lang} />

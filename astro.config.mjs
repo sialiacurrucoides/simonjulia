@@ -1,7 +1,23 @@
 // @ts-check
+import { rename, rmdir } from 'node:fs/promises';
 import { defineConfig, fontProviders } from 'astro/config';
 
 import sitemap from "@astrojs/sitemap";
+
+// Cloudflare Pages serves the closest 404.html up the directory tree, but Astro
+// only writes that filename for the root page: /hu/404 becomes hu/404/index.html.
+/** @type {import('astro').AstroIntegration} */
+const localized404 = {
+  name: 'localized-404',
+  hooks: {
+    'astro:build:done': async ({ dir }) => {
+      for (const lang of ['en', 'hu']) {
+        await rename(new URL(`${lang}/404/index.html`, dir), new URL(`${lang}/404.html`, dir));
+        await rmdir(new URL(`${lang}/404/`, dir));
+      }
+    },
+  },
+};
 
 // https://astro.build/config
 export default defineConfig({
@@ -20,7 +36,7 @@ export default defineConfig({
       }
 ],
 site: 'https://simonjulia.hu/',
-integrations: [sitemap()],
+integrations: [sitemap({ filter: (page) => !page.includes('/404') }), localized404],
 markdown: {
   // Shiki highlights tokens with inline `style="color:..."` attributes, which
   // CSP hash/nonce sources can't cover (they only apply to <style> elements,

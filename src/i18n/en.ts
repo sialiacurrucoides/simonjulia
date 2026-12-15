@@ -85,6 +85,11 @@ export default {
       }
     },
   },
+  notFound: {
+    heading: "Page not found",
+    message: "This page doesn't exist or has moved.",
+    homeLink: "Go to the home page",
+  },
   footer: {
     copyright: "- © Júlia Simon 2021 -",
   },

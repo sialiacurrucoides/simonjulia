@@ -85,6 +85,11 @@ export default {
       }
     },
   },
+  notFound: {
+    heading: "Az oldal nem található",
+    message: "Ez az oldal nem létezik, vagy átkerült máshová.",
+    homeLink: "Ugrás a főoldalra",
+  },
   footer: {
     copyright: "- © Simon Júlia 2021 -",
   },

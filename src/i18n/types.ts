@@ -50,6 +50,11 @@ export type Translation = {
       features: Record<KasszyFeature, { title: string; description: string }>;
     };
   };
+  notFound: {
+    heading: string;
+    message: string;
+    homeLink: string;
+  };
   footer: {
     copyright: string;
   };

@@ -1,0 +1,26 @@
+---
+import { getLang } from "../i18n";
+import Layout from "../layouts/Layout.astro";
+
+const { lang = "en" } = Astro.props;
+const t = getLang(lang).notFound;
+---
+
+<Layout lang={lang} title={`${t.heading} | Simon Júlia`} description={t.message} noindex>
+  <div class="inner-container not-found">
+    <h1>{t.heading}</h1>
+    <p>{t.message}</p>
+    <a href={`/${lang}/`}>{t.homeLink}</a>
+  </div>
+</Layout>
+
+<style>
+  .not-found {
+    padding-block: 4rem;
+    text-align: center;
+  }
+
+  .not-found p {
+    margin-bottom: 1rem;
+  }
+</style>

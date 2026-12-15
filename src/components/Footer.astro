@@ -6,7 +6,7 @@ const { lang = "en" } = Astro.props;
 const t = getLang(lang);
 ---
 <footer>
-    <DyslexicModeToggle />
+    <DyslexicModeToggle lang={lang} />
     <p class="copyright">{t.footer.copyright}</p>
 </footer>
 

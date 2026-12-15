@@ -4,7 +4,7 @@ const currentPath = Astro.url.pathname;
 // remove the language prefix
 const pathWithoutLang = currentPath.replace(/^\/(en|hu)/, "");
 
-const { lang } = Astro.params;
+const { lang = "en" } = Astro.props;
 ---
 <div class="lang-switcher">
     <a href={`/en${pathWithoutLang}`} >
