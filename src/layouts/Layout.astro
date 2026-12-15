@@ -30,6 +30,7 @@ const localizedUrl = (locale: string) =>
     <meta name="description" content={metaDescription} />
     {localizedPath && (
       <>
+        <link rel="canonical" href={new URL(Astro.url.pathname, Astro.site).href} />
         <link rel="alternate" hreflang="en" href={localizedUrl("en")} />
         <link rel="alternate" hreflang="hu" href={localizedUrl("hu")} />
         <link rel="alternate" hreflang="x-default" href={localizedUrl("en")} />
