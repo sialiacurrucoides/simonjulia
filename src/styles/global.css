@@ -141,6 +141,40 @@ h4 {
   }
 }
 
+/* Wrap tables in posts with this: a table wider than the screen scrolls on its own. */
+.table-scroll {
+  overflow-x: auto;
+}
+
+.table-scroll:focus-visible {
+  outline: 2px solid var(--main-bg-color);
+  outline-offset: -2px;
+}
+
+.table-scroll table {
+  border-collapse: collapse;
+}
+
+.table-scroll :is(th, td) {
+  padding: 0.1rem 1rem 0.1rem 0;
+  text-align: left;
+}
+
+.table-scroll :is(th, td):last-child {
+  padding-right: 0;
+}
+
+.table-scroll th {
+  vertical-align: bottom;
+}
+
+@media screen and (max-width: 600px) {
+  .table-scroll :is(th, td) {
+    padding-right: 0.5rem;
+    font-size: 0.9rem;
+  }
+}
+
 .tag-title {
   text-align: center;
   margin: 2rem;

@@ -152,13 +152,17 @@ You should also provide an account recovery mechanism for situations where users
 
 Protect Against
 
-| Method             | Brute Force &nbsp; &nbsp; | Credential Leaks &nbsp; &nbsp; | Phishing &nbsp; &nbsp; |
-| ------------------ | ---------------------------- | --------------------------------- | ------------------------- |
-| Password           | ⚠️                           | ❌                                 | ❌                         |
-| SMS                | ✅                            | ✅                                 | ❌                         |
-| Email OTP          | ✅                            | ✅                                 | ❌                         |
-| TOTP               | ✅                            | ✅                                 | ❌                         |
-| Passkey / WebAuthn &nbsp; | ✅                            | ✅                                 | ✅                         |
+<div class="table-scroll" role="region" aria-label="What each method protects against" tabindex="0">
+
+| Method             | Brute Force | Credential Leaks | Phishing |
+| ------------------ | ----------- | ---------------- | -------- |
+| Password           | ⚠️          | ❌               | ❌       |
+| SMS                | ✅          | ✅               | ❌       |
+| Email OTP          | ✅          | ✅               | ❌       |
+| TOTP               | ✅          | ✅               | ❌       |
+| Passkey / WebAuthn | ✅          | ✅               | ✅       |
+
+</div>
 
 <br>
 

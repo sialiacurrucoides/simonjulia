@@ -92,13 +92,18 @@ A felhasználók számára érdemes lehetővé tenni több passkey regisztrálá
 ## Konklúzió
 
 Mi mitől véd?
-| Módszer            | Brute force&nbsp;  &nbsp;| Adatszivárgás&nbsp;  &nbsp;| Phishing&nbsp; &nbsp;|
-| ------------------ | -----------------        | -------------------        | -------------- |
-| Jelszó             | ⚠️                       | ❌                          | ❌             |
-| SMS                | ✅                       | ✅                          | ❌             |
-| Email OTP          | ✅                       | ✅                          | ❌             |
-| TOTP               | ✅                       | ✅                          | ❌             |
-| Passkey/WebAuthn &nbsp;   | ✅                | ✅                          | ✅             |
+
+<div class="table-scroll" role="region" aria-label="Melyik módszer mitől véd" tabindex="0">
+
+| Módszer            | Brute force | Adat&shy;szivárgás | Phishing |
+| ------------------ | ----------- | ------------- | -------- |
+| Jelszó             | ⚠️          | ❌            | ❌       |
+| SMS                | ✅          | ✅            | ❌       |
+| Email OTP          | ✅          | ✅            | ❌       |
+| TOTP               | ✅          | ✅            | ❌       |
+| Passkey / WebAuthn | ✅          | ✅            | ✅       |
+
+</div>
 
 <br>
 
