@@ -44,10 +44,10 @@ Posts render through `MarkdownLayout.astro`, which expects `frontmatter` (title/
 - `DigitalGarden.astro`, `AboutMe.astro`, `Projects.astro` — sections of the single-page home layout, each fed by `Astro.params.lang`.
 - `ProjectCard.astro` is driven by the static `projects` array in `src/constants/index.ts` (not a content collection) — add new portfolio projects there, plus matching images in `src/assets/projects/`.
 - `src/assets/icons/*.astro` — inline SVG icon components used across project/skill listings.
-- Dyslexia-friendly mode (`DyslexicModeToggle.astro`) toggles the `--font-dyslexic` CSS variable font (`@fontsource/opendyslexic`) registered in `astro.config.mjs`.
+- Dyslexia-friendly mode (`DyslexicModeToggle.astro`) toggles the `--font-dyslexic` CSS variable font registered in `astro.config.mjs`.
 
 ### Astro config notes (`astro.config.mjs`)
 
-- Fonts (`Montserrat`, `OpenDyslexic`) are registered via the experimental `fonts` config using `fontProviders.fontsource()`.
+- Fonts (`Montserrat`, `OpenDyslexic`) are registered via the experimental `fonts` config using `fontProviders.fontsource()` and loaded by the `<Font />` components in `Layout.astro`, which also generate size-matched fallbacks to prevent layout shift.
 - `@astrojs/sitemap` integration is enabled; `site` is set to the production URL, required for correct sitemap/canonical URLs.
 - A custom CSP (`security.csp.directives`) is set — when adding any external resource (script, font, image host, API call), update the relevant `*-src` directive here or it will be blocked in production.

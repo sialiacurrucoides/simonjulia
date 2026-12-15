@@ -41,12 +41,18 @@ export default defineConfig({
           name: "Montserrat",
           cssVariable: "--font-normal",
           weights: [400, 700],
+          styles: ["normal"],
+          // latin-ext has the Hungarian ő and ű.
+          subsets: ["latin", "latin-ext"],
+          fallbacks: ["sans-serif"],
       },
       {
           provider: fontProviders.fontsource(),
           name: "OpenDyslexic",
           cssVariable: "--font-dyslexic",
-          weights:[400, 700]
+          weights: [400, 700],
+          styles: ["normal"],
+          fallbacks: ["sans-serif"],
       }
 ],
 site: 'https://simonjulia.hu/',
