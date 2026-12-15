@@ -1,4 +1,5 @@
 ---
+import { createHash } from "node:crypto";
 import { Font } from "astro:assets";
 import Footer from "../components/Footer.astro";
 import Navigation from "../components/Navigation.astro";
@@ -23,6 +24,11 @@ const metaDescription = description || t.metaDescription;
 const localizedPath = Astro.url.pathname.match(/^\/(?:en|hu)(\/.*)?$/);
 const localizedUrl = (locale: string) =>
   new URL(`/${locale}${localizedPath?.[1] ?? "/"}`, Astro.site).href;
+
+// Runs before the first paint, so the page doesn't reflow when the saved font is
+// applied. Astro's CSP doesn't hash is:inline scripts, so the hash is added here.
+const applySavedFont = `try{if(localStorage.getItem("dyslexic-font")==="true")document.body.classList.add("dyslexic")}catch{}`;
+Astro.csp?.insertScriptHash(`sha256-${createHash("sha256").update(applySavedFont).digest("base64")}`);
 ---
 
 <html lang={lang}>
@@ -53,6 +59,7 @@ const localizedUrl = (locale: string) =>
   </head>
 
   <body>
+    <script is:inline set:html={applySavedFont} />
     <header class="header">
         <Navigation lang={lang} />
     </header>

@@ -17,29 +17,20 @@ const t = getLang(lang);
 </section>
 
 <script>
-    window.addEventListener('load', () => {
-        const key = "dyslexic-font";
-        const checkbox = document.getElementById("font-toggle") as HTMLInputElement;
+    const checkbox = document.getElementById("font-toggle") as HTMLInputElement | null;
 
-        if (!checkbox){
-            return;
-        }
-
-        // Initialize state from localStorage
-        const isEnabled = localStorage.getItem(key) === "true";
-        if (isEnabled) {
-            document.body.classList.add("dyslexic");
-            checkbox.checked = true;
-            checkbox.setAttribute("aria-checked", "true")
-        }
+    if (checkbox) {
+        // Layout.astro applies the saved setting to the body before the first paint.
+        const isEnabled = document.body.classList.contains("dyslexic");
+        checkbox.checked = isEnabled;
+        checkbox.setAttribute("aria-checked", isEnabled.toString());
 
         checkbox.addEventListener("change", () => {
-            document.body.classList.toggle("dyslexic");
-            const enabled = document.body.classList.contains("dyslexic");
-            localStorage.setItem(key, enabled.toString());
-            checkbox.setAttribute("aria-checked", enabled.toString())
+            const enabled = document.body.classList.toggle("dyslexic");
+            localStorage.setItem("dyslexic-font", enabled.toString());
+            checkbox.setAttribute("aria-checked", enabled.toString());
         });
-    });
+    }
 
 </script>
 
