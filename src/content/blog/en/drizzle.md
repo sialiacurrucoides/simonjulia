@@ -45,7 +45,7 @@ export default {
     },
 } satisfies Config;
 ```
-<figcaption>Konfigurációs fájl a gyökér mappában</figcaption>
+<figcaption>Configuration file in the root folder</figcaption>
 
 <br>
 
