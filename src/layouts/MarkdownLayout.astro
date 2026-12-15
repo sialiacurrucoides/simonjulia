@@ -39,6 +39,8 @@ const isoDate = (value: Date) => value.toISOString().slice(0, 10);
     max-width: 700px;
     margin: 0 auto;
     padding: 2em;
+    /* Break words and links that are longer than the line instead of cutting them off. */
+    overflow-wrap: break-word;
   }
 
   .dates {
@@ -94,6 +96,13 @@ const isoDate = (value: Date) => value.toISOString().slice(0, 10);
 
       .content img {
         width: 100%;
+      }
+
+      /* Long words (mostly Hungarian) split at a syllable, following the page's lang. */
+      .markdown-layout :global(:is(h1, h2, h3)) {
+        -webkit-hyphens: auto;
+        hyphens: auto;
+        hyphenate-limit-chars: 12;
       }
     }
 </style>
