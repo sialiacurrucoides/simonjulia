@@ -48,12 +48,20 @@ const t = getLang(lang);
   display: flex;
   align-items: center;
   gap: 1rem;
+  max-width: var(--inner-container-width);
+  margin: 0 auto;
   padding: 1rem;
 }
 
-@media (max-width: 800px) {
+@media (max-width: 900px) {
     .settings {
         flex-direction: column;
+    }
+
+    /* At this width the text takes the same number of lines in both languages,
+       so the footer doesn't jump when switching between them. */
+    .settings p {
+        max-width: 25.5rem;
     }
 }
 
@@ -119,7 +127,18 @@ const t = getLang(lang);
 
 /* Label text next to toggle */
 .label-text {
+  /* Fixed width: otherwise the long text next to it squeezes the label, and it
+     wraps to a different number of lines per language. */
+  flex: none;
+  width: 12rem;
   font-size: 1rem;
   user-select: none;
+}
+
+@media (max-width: 900px) {
+    .label-text {
+        width: auto;
+        text-align: center;
+    }
 }
 </style>
