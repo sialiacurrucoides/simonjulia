@@ -99,6 +99,12 @@ security: {
         "base-uri 'self'",
         "form-action 'self'",
       ],
+      // Cloudflare injects its Web Analytics script at the edge. It reports to
+      // /cdn-cgi/rum on this domain, which connect-src 'self' already covers.
+      // Setting resources replaces Astro's default, so 'self' must be listed.
+      scriptDirective: {
+        resources: ["'self'", "https://static.cloudflareinsights.com"],
+      },
     },
   },
 });
