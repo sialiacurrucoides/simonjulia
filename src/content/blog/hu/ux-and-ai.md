@@ -3,6 +3,9 @@ title: "UX AI-jal"
 description: "Lehet, hogy még nem találtam meg a megfelelő skillt, plugint vagy hookot, de még mindig nem tudom elengedni az AI kezét, ha a felhasználói élményről van szó."
 date: 2026-12-03
 tags: ["frontend", "UX", "accessibility"]
+shareImage:
+  src: "/share/ux-and-ai.jpg"
+  alt: "AI jól teljesít széles képernyőn, mobil nézetben már megkérdőjelezhetően"
 ---
 <figure class="diagram4">
   <img src="/ai-desktop-vs-mobile.webp" srcset="/ai-desktop-vs-mobile.webp 1x, /ai-desktop-vs-mobile-2x.webp 2x" alt="AI jól teljesít széles képernyőn, mobil nézetben már megkérdőjelezhetően" width="628" height="785" fetchpriority="high" />
@@ -89,4 +92,4 @@ Ahhoz, hogy egy CSS-osztályt megváltoztasson, azonosítania kell a releváns k
 
 ## Összegzés
 
-Ez a cikk nem arról szól, hogy nem elég jó az AI. [Már korábban írtam](/hu/blog/my-experiences-with-ai), hogy meglepett, hogy mennyit fejlődött az elmúlt évben. Pont a lenyűgöző teljesítménye miatt lankadt néha az éberségem, és kellett rájönnöm, hogy még sok mindenre oda kell figyelni. Talán eljön az a pont, amikor már nem kell. Jelenleg viszont szerintem még ne engedjük el a gyeplőt.
+Ez a cikk nem arról szól, hogy nem elég jó az AI. [Már korábban írtam](/hu/blog/my-experiences-with-ai/), hogy meglepett, hogy mennyit fejlődött az elmúlt évben. Pont a lenyűgöző teljesítménye miatt lankadt néha az éberségem, és kellett rájönnöm, hogy még sok mindenre oda kell figyelni. Talán eljön az a pont, amikor már nem kell. Jelenleg viszont szerintem még ne engedjük el a gyeplőt.

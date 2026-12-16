@@ -49,7 +49,7 @@ It is always worth following the latest documentation, because the compiler ecos
 
 We can verify that everything works by checking React Developer Tools and looking for the small Memo indicators in the component tree.  
 
-<figure class="diagram4"> <img src="/react_dev_tools.webp" alt="React Developer Tools component tree view" loading="lazy" /> <figcaption>React Developer Tools component tree view</figcaption> </figure> 
+<figure class="diagram4"> <img src="/react_dev_tools.webp" alt="React Developer Tools component tree view" width="670" height="548" loading="lazy" /> <figcaption>React Developer Tools component tree view</figcaption> </figure> 
 
 <br>
 

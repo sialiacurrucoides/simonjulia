@@ -4,10 +4,13 @@ title: "Observability"
 description: "Observability is the ability to understand the state of a system through the data it produces. It is a broader concept than monitoring because it also enables us to investigate and troubleshoot issues we did not anticipate."
 date: 2026-06-12
 tags: ["frontend", "backend", "DevOps"]
+shareImage:
+  src: "/share/observability.jpg"
+  alt: "Uptime Kuma dashboard section"
 ---
 
 <figure class="diagram2">
-  <img src="/uptime_kuma_section.webp" alt="Uptime Kuma dashboard section" loading="lazy" />
+  <img src="/uptime_kuma_section.webp" alt="Uptime Kuma dashboard section" width="630" height="343" loading="lazy" />
   <figcaption>Uptime Kuma dashboard excerpt</figcaption>
 </figure>
 

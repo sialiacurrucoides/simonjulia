@@ -3,9 +3,12 @@ title: "Több Faktoros Hitelesítés"
 description: "Hitelesítés történhet az alapján, hogy mit tudunk, mivel rendelkezünk illetve, hogy mik vagyunk. Ha ezekből többet is igényel egy hitelesítés, akkor beszélünk több faktorról."
 date: 2026-06-19
 tags: ["frontend", "backend", "security"]
+shareImage:
+  src: "/share/mfa_hu.jpg"
+  alt: "A három hitelesítési tényező: amit tudsz, amivel rendelkezel és ami vagy"
 ---
 <figure class="diagram3">
-  <img src="/mfa_hu.svg" alt="Hitelesítés három forrása" loading="lazy" />
+  <img src="/mfa_hu.svg" alt="Hitelesítés három forrása" width="960" height="580" loading="lazy" />
 </figure>
 
 Többfaktoros hitelesítésről akkor beszélünk, ha legalább két különböző kategóriából származó faktort használunk.

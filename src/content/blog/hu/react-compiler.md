@@ -48,7 +48,7 @@ Mindig érdemes a legfrissebb dokumentációt követni, mert a compiler ökoszis
 
 Ellenőrizhetjük, hogy sikerült-e, ha a React Developer Tools-t használva látjuk a kis Memo jelöléseket a komponens fában.
 <figure class="diagram4">
-  <img src="/react_dev_tools.webp" alt="React Developer Tools komponens nézet" loading="lazy" />
+  <img src="/react_dev_tools.webp" alt="React Developer Tools komponens nézet" width="670" height="548" loading="lazy" />
   <figcaption>React Developer Tools komponens nézet</figcaption>
 </figure>
 

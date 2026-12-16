@@ -11,14 +11,17 @@ interface Props {
   title?: string;
   description?: string;
   noindex?: boolean;
+  ogType?: "website" | "article";
+  shareImage?: { src: string; alt: string };
   structuredData?: object;
 }
 
-const { lang = "en", title, description, noindex = false, structuredData } = Astro.props as Props;
+const { lang = "en", title, description, noindex = false, ogType = "website", shareImage, structuredData } = Astro.props as Props;
 const t = getLang(lang);
 
 const pageTitle = title || t.metaTitle;
 const metaDescription = description || t.metaDescription;
+const socialImage = shareImage ?? { src: `/share_${lang}.png`, alt: t.shareImageAlt };
 
 // Every /en/ page has a /hu/ counterpart at the same path, and vice versa.
 const localizedPath = Astro.url.pathname.match(/^\/(?:en|hu)(\/.*)?$/);
@@ -44,6 +47,18 @@ Astro.csp?.insertScriptHash(`sha256-${createHash("sha256").update(applySavedFont
         <link rel="alternate" hreflang="en" href={localizedUrl("en")} />
         <link rel="alternate" hreflang="hu" href={localizedUrl("hu")} />
         <link rel="alternate" hreflang="x-default" href={localizedUrl("en")} />
+        <meta property="og:type" content={ogType} />
+        <meta property="og:site_name" content={t.author.name} />
+        <meta property="og:title" content={pageTitle} />
+        <meta property="og:description" content={metaDescription} />
+        <meta property="og:url" content={new URL(Astro.url.pathname, Astro.site).href} />
+        <meta property="og:image" content={new URL(socialImage.src, Astro.site).href} />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta property="og:image:alt" content={socialImage.alt} />
+        <meta property="og:locale" content={lang === "hu" ? "hu_HU" : "en_US"} />
+        <meta property="og:locale:alternate" content={lang === "hu" ? "en_US" : "hu_HU"} />
+        <meta name="twitter:card" content="summary_large_image" />
       </>
     )}
     {structuredData && (

@@ -3,6 +3,9 @@ title: "UX with AI"
 description: "Maybe I just haven't found the right skill, plugin or hook yet, but when it comes to user experience, I still can't let go of the AI's hand."
 date: 2026-12-03
 tags: ["frontend", "UX", "accessibility"]
+shareImage:
+  src: "/share/ux-and-ai.jpg"
+  alt: "AI nails the design on desktop, not necessarily on mobile"
 ---
 <figure class="diagram4">
   <img src="/ai-desktop-vs-mobile.webp" srcset="/ai-desktop-vs-mobile.webp 1x, /ai-desktop-vs-mobile-2x.webp 2x" alt="AI nails the design on desktop, not necessarily on mobile" width="628" height="785" fetchpriority="high" />
@@ -89,4 +92,4 @@ To change a CSS class, it has to locate the relevant code, verify the result in 
 
 ## Summary
 
-This article isn't about AI not being good enough. [I wrote earlier](/en/blog/my-experiences-with-ai) about how surprised I was by how much it improved over the past year. It was precisely its impressive performance that sometimes made my vigilance slip, and I had to realize there are still many things to watch out for. Maybe there will come a point when we no longer need to. For now, though, I don't think we should let go of the reins.
+This article isn't about AI not being good enough. [I wrote earlier](/en/blog/my-experiences-with-ai/) about how surprised I was by how much it improved over the past year. It was precisely its impressive performance that sometimes made my vigilance slip, and I had to realize there are still many things to watch out for. Maybe there will come a point when we no longer need to. For now, though, I don't think we should let go of the reins.

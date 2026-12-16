@@ -4,12 +4,15 @@ title: "Content Security Policy"
 description: "Content Security Policy (CSP) allows us to define which resources are considered trusted on our website and which ones should be blocked. This helps strengthen our defenses against a wide range of attacks."
 date: 2026-06-25
 tags: ["frontend", "DevOps", "security"]
+shareImage:
+  src: "/share/csp_en.jpg"
+  alt: "How Content Security Policy works: scripts from allowed sources run, scripts from other sources are blocked"
 ---
 
 <figure class="diagram3">
   <picture>
-    <source media="(max-width: 600px)" srcset="/csp_en_mobile.svg" />
-    <img src="/csp_en.svg" alt="CSP" loading="lazy" />
+    <source media="(max-width: 600px)" srcset="/csp_en_mobile.svg" width="300" height="534" />
+    <img src="/csp_en.svg" alt="CSP" width="920" height="240" loading="lazy" />
   </picture>
 </figure>
 

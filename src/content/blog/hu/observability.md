@@ -3,9 +3,12 @@ title: "Megfigyelhetőség"
 description: "A megfigyelhetőség (observability) az a képesség, hogy egy rendszer állapotáról információkat szerezzünk a rendszer által kibocsátott adatok alapján. Tágabb fogalom, mint a monitorozás, mivel azon események kezelését is lehetővé teszi, amire nem számítottunk."
 date: 2026-06-12
 tags: ["frontend", "backend", "DevOps"]
+shareImage:
+  src: "/share/observability.jpg"
+  alt: "Részlet az Uptime Kuma felületéből"
 ---
 <figure class="diagram2">
-  <img src="/uptime_kuma_section.webp" alt="Uptime Kuma dashboard section" loading="lazy" />
+  <img src="/uptime_kuma_section.webp" alt="Uptime Kuma dashboard section" width="630" height="343" loading="lazy" />
   <figcaption>Uptime Kuma panel részlet</figcaption>
 </figure>
 

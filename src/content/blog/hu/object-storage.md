@@ -3,6 +3,9 @@ title: "Object storage"
 description: "Adatbázis-másolatok mentése, médiafájlok kiszolgálása, nagy mennyiségű tanító adat tárolása. Példák, amikor érdemes megfontolni egy object storage bekötését."
 date: 2026-09-19
 tags: ["backend", "db", "DevOps"]
+shareImage:
+  src: "/share/object-storage.jpg"
+  alt: "Object storage, ruhatár analógia"
 ---
 
 <figure class="diagram4">

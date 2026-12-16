@@ -30,10 +30,19 @@ export async function getStaticPaths(): Promise<{ params: { tag: string, lang: s
 }
 
 const { posts } = Astro.props;
-const title = getLang(lang).tagMetaTitle.replace('{tag}', tag);
+const t = getLang(lang);
+const title = t.tagMetaTitle.replace('{tag}', tag);
+
+// The newest few titles make each tag's description unique without getting too long.
+const newestTitles = [...posts]
+  .sort((a, b) => b.data.date.getTime() - a.data.date.getTime())
+  .slice(0, 3)
+  .map((post) => post.data.title)
+  .join(', ');
+const description = t.tagMetaDescription.replace('{tag}', tag).replace('{posts}', () => newestTitles);
 
 ---
-<Layout lang={lang} title={title}>
+<Layout lang={lang} title={title} description={description}>
   <h1 class="tag-title">{tag}</h1>
   <ul class="post-list">
     {posts.map((article) => <PostLinkItem title={article.data.title} date={article.data.date} slug={article.id.split('/')[1].replace(".md", "")} lang={lang} />)}

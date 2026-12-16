@@ -3,10 +3,13 @@ title: "Hogy kezeljük az offline állapotot?"
 description: "Ha a kapcsolat rövid időre megszakad, a webes alkalmazás csak a böngésző offline képernyőjét tudja megjeleníteni. Kivéve, ha gondoskodunk offline elérhető adatokról. Ehhez meg kell ismerkednünk a service worker-ekkel és a böngésző által biztosított adattárolási lehetőségekkel."
 date: 2026-07-10
 tags: ["frontend", "security"]
+shareImage:
+  src: "/share/offline-support.jpg"
+  alt: "Offline állapotot jelző értesítés egy mobilalkalmazásban"
 ---
 
 <figure class="diagram2">
-  <img src="/offline.webp" alt="Offline állapotot jelző értesítés egy mobilalkalmazásban" loading="lazy" />
+  <img src="/offline.webp" alt="Offline állapotot jelző értesítés egy mobilalkalmazásban" width="754" height="392" loading="lazy" />
   <figcaption>Példa egy offline állapotot jelző felhasználói visszajelzésre</figcaption>
 </figure>
 

@@ -3,11 +3,14 @@ title: "Content Security Policy"
 description: "A Content Security Policy (CSP) segítségével megadhatjuk, hogy milyen források használatát tekintjük biztonságosnak az oldalunkon, és mi az amit tiltunk. Ezáltal számos támadási formával szemben növelhetjük a védelmünket."
 date: 2026-06-25
 tags: ["frontend", "DevOps", "security"]
+shareImage:
+  src: "/share/csp_hu.jpg"
+  alt: "A Content Security Policy működése: az engedélyezett forrásból származó kód futhat, a többit a böngésző blokkolja"
 ---
 <figure class="diagram3">
   <picture>
-    <source media="(max-width: 600px)" srcset="/csp_hu_mobile.svg" />
-    <img src="/csp_hu.svg" alt="CSP" loading="lazy" />
+    <source media="(max-width: 600px)" srcset="/csp_hu_mobile.svg" width="300" height="534" />
+    <img src="/csp_hu.svg" alt="CSP" width="920" height="240" loading="lazy" />
   </picture>
 </figure>
 

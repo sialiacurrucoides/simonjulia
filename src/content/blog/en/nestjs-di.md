@@ -8,6 +8,9 @@ date: 2026-08-20
 
 tags: ["backend"]
 
+shareImage:
+  src: "/share/nestjs-di.jpg"
+  alt: "A chef labeled NestJS pours a pot labeled UserService into a cauldron labeled DI Container while reading a TypeScript metadata cookbook, as UserController rings for it"
 ---
 
 <figure class="diagram3">

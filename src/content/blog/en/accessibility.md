@@ -28,7 +28,7 @@ On Mac devices, the __VoiceOver__ application is available by default. When laun
 ### Rendering tab of Chrome developer tools
  If you don’t know how to open it, you can search for the term _rendering_ with "Command + Shift + P". Here, for example, using the _Emulate vision deficiencies_ section, you can see how your site looks with different types of visual impairments. Chrome also has an Accessibility tab, which can be useful.
 <figure class="diagram4">
-  <img src="/devtools_rendering.webp" alt="Chrome dev tools rendering" loading="lazy" />
+  <img src="/devtools_rendering.webp" alt="Chrome dev tools rendering" width="1040" height="344" loading="lazy" />
 </figure>
 
 <br>

@@ -3,10 +3,13 @@ title: "Valós idejű értesítés küldés"
 description: "A HTTP kommunikáció alapvetően kérés–válasz (request–response) modell szerint működik. A kliens csak akkor kap új adatot, ha újabb kérést küld a szervernek. Ezért egy állapotváltozás folyamatos követéséhez gyakran pollingra vagy más technikára van szükség. Erre a problémára adott megoldást a WebSocket, ami lehetővé teszi a kapcsolat hosszú ideig való fenntartását. A gyakorlatban legtöbbször a Socket.IO az, ami segítségünkre lesz, mert megoldásokat tartalmaz sok olyan problémára, amire a WebSocket önmagában nem."
 date: 2026-07-24
 tags: ["frontend", "backend"]
+shareImage:
+  src: "/share/socketio_hu.jpg"
+  alt: "Adatáramlás a nyitott kapcsolaton keresztül"
 ---
 <figure class="diagram3">
   <picture>
-    <source media="(max-width: 600px)" srcset="/socketio_hu_mobile.svg" />
+    <source media="(max-width: 600px)" srcset="/socketio_hu_mobile.svg" width="320" height="1090" />
     <img src="/socketio_hu.svg" alt="Adatáramlás a nyitott kapcsolaton keresztül" width="900" height="630" loading="lazy" />
   </picture>
   <figcaption>Adatáramlás a nyitott kapcsolaton keresztül</figcaption>
@@ -58,7 +61,7 @@ Természetesen mi is megírhatjuk a megoldásokat, de miért ne használnánk eg
 
 <figure class="diagram3">
   <picture>
-    <source media="(max-width: 600px)" srcset="/socketio-handshake_hu_mobile.svg" />
+    <source media="(max-width: 600px)" srcset="/socketio-handshake_hu_mobile.svg" width="320" height="480" />
     <img src="/socketio-handshake_hu.svg" alt="HTTP kézfogás, majd frissítés WebSocketre, sikertelenség esetén polling" width="900" height="420" loading="lazy" />
   </picture>
   <figcaption>HTTP kézfogás → WebSocket frissítés (vagy polling, ha nem sikerül)</figcaption>

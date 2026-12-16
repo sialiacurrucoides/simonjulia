@@ -1,7 +1,9 @@
 export default {
   metaTitle: "Simon Júlia - Webfejlesztő",
   tagMetaTitle: "Bejegyzések: {tag} | Simon Júlia",
-  metaDescription: "Simon Júlia webfejlesztő",
+  tagMetaDescription: "Simon Júlia webfejlesztő jegyzetei a(z) „{tag}” témában: {posts}",
+  metaDescription: "Simon Júlia webfejlesztő személyes oldala: jegyzetek webfejlesztésről, adatbázisokról, biztonságról és AI-ról, valamint saját projektek.",
+  shareImageAlt: "Simon Júlia webfejlesztő, mellette egy illusztrált kert, a virágok között technológiák logóival",
   nav: {
     blog: "Digitális kert",
     about: "Rólam",

@@ -3,6 +3,9 @@ title: "Monitorozás Grafana segítségével"
 description: "Ideális esetben hamarabb szeretnénk értesülni egy esetleges összeomlásról vagy lassulásról, mint ahogy a felhasználói panaszok megérkeznének. A Grafana segítségével megjeleníthetjük a különböző forrásból gyűjtött adatainkat és a kritikus változásokra értesítéseket állíthatunk be."
 date: 2026-08-08
 tags: ["backend", "DevOps"]
+shareImage:
+  src: "/share/grafana.jpg"
+  alt: "Grafana panelek"
 ---
 
 <figure class="diagram3 grafanaDiagram">

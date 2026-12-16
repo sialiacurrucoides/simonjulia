@@ -1,7 +1,9 @@
 export default {
   metaTitle: "Júlia Simon - Web developer",
   tagMetaTitle: "Posts about {tag} | Júlia Simon",
-  metaDescription: "The personal website of web developer Júlia Simon.",
+  tagMetaDescription: "Notes by web developer Júlia Simon on the topic “{tag}”: {posts}",
+  metaDescription: "The personal website of web developer Júlia Simon: notes on web development, databases, security and AI, plus portfolio projects.",
+  shareImageAlt: "Júlia Simon, web developer, next to an illustrated garden with technology logos among the flowers",
   nav: {
     blog: "Digital garden",
     about: "About me",

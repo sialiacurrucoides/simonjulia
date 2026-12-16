@@ -8,6 +8,9 @@ date: 2026-09-05
 
 tags: ["backend", "db"]
 
+shareImage:
+  src: "/share/postgre-sql.jpg"
+  alt: "Interpreting an SQL request in a toy factory"
 ---
 
 <figure class="diagram4">
@@ -42,7 +45,7 @@ Of course, the best way to learn is to invest the time and effort to solve probl
 
 So no, I don't write queries by hand. However, I had a small PostgreSQL quiz made that uses multiple-choice questions, so instead of doomscrolling, I occasionally do a round while waiting for some "flibberigibbetting" to finish. You can find it here if you're interested too:
 
-<a href="/en/sql-quiz">SQL quiz - with level selection</a>
+<a href="/en/sql-quiz/">SQL quiz - with level selection</a>
 
 <br>
 
@@ -174,7 +177,7 @@ If we enter our database container, we can run a query using **EXPLAIN**. It sho
 
 <br>
 
-Using this method, we can test whether indexes created for performance improvements are actually being used (if the concept of an index is unfamiliar, see <a href="/en/blog/database-fundamentals">Database fundamentals</a>).
+Using this method, we can test whether indexes created for performance improvements are actually being used (if the concept of an index is unfamiliar, see <a href="/en/blog/database-fundamentals/">Database fundamentals</a>).
 
 However, we should keep in mind that a local environment often contains only a fraction of the data available in production. If we run the test, we may easily get a sequential scan as the chosen plan (reading the entire table), because with only 10 rows of data, that can be an efficient strategy.
 

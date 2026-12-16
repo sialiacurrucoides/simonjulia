@@ -1,8 +1,11 @@
 ---
 title: "My Experience with AI"
-description: ""
+description: "How I went from occasional ChatGPT questions to building with Claude Code: my setup, the tools I kept, and how my work as a developer has changed."
 date: 2026-10-24
 tags: ["backend", "frontend", "DevOps", "security"]
+shareImage:
+  src: "/share/my-experiences-with-ai.jpg"
+  alt: "My AI team"
 ---
 <figure class="diagram4">
   <img src="/ai-team.webp" srcset="/ai-team.webp 1x, /ai-team-2x.webp 2x" alt="My AI team" width="628" height="785" loading="lazy" />

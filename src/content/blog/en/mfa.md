@@ -4,10 +4,13 @@ title: "Multi-Factor Authentication"
 description: "Authentication can be based on something you know, something you have, or something you are. When an authentication process requires factors from more than one category, it is considered multi-factor authentication."
 date: 2026-06-19
 tags: ["frontend", "backend", "security"]
+shareImage:
+  src: "/share/mfa_en.jpg"
+  alt: "The three authentication factors: what you know, what you have and what you are"
 ---
 
 <figure class="diagram3">
-  <img src="/mfa_en.svg" alt="Multi-Factor Authentication" loading="lazy" />
+  <img src="/mfa_en.svg" alt="Multi-Factor Authentication" width="960" height="580" loading="lazy" />
 </figure>
 
 We talk about multi-factor authentication (MFA) when authentication requires at least two factors from different categories.

@@ -3,6 +3,9 @@ title: "PostgreSQL"
 description: "Annak mélyebb megértése, hogyan kérjük el a számunkra szükséges adatokat az adatbázistól, segíthet elkerülni az olyan hibákat, amelyek kevés adattal tesztelve rejtve maradnak."
 date: 2026-09-05
 tags: ["backend", "db"]
+shareImage:
+  src: "/share/postgre-sql.jpg"
+  alt: "SQL kérés értelmezése a játékgyárban"
 ---
 
 <figure class="diagram4">
@@ -32,7 +35,7 @@ Természetesen a legjobb módja a tanulásnak, ha belefektetjük az időt és er
 
 Szóval nem, nem írom kézzel a lekérdezéseket. Viszont irattam egy kis PostgreSQL kvízt, ami feleletválasztós, így doomscrolling helyett egy-egy "flibberigibbetting"-re való várakozás alatt futok vele egy-egy kört. Itt érhető el, ha téged is érdekel:
 
-<a href="/hu/sql-quiz">SQL kvíz - szintválasztóval</a>
+<a href="/hu/sql-quiz/">SQL kvíz - szintválasztóval</a>
 
 <br>
 
@@ -154,7 +157,7 @@ Ha belépünk az adatbázisunk konténerébe, akkor adott kérést futtathatunk 
 
 <br>
 
-Ezzel a módszerrel tudjuk tesztelni, hogy a gyorsítás kedvéért létrehozott indexeink felhasználásra kerülnek-e (ha nem ismerős az index fogalma, lásd <a href="/hu/blog/database-fundamentals">Adatbázis alapok</a>).  
+Ezzel a módszerrel tudjuk tesztelni, hogy a gyorsítás kedvéért létrehozott indexeink felhasználásra kerülnek-e (ha nem ismerős az index fogalma, lásd <a href="/hu/blog/database-fundamentals/">Adatbázis alapok</a>).  
 Azonban tartsuk szem előtt, hogy lokális környezetben sokszor töredék adatunk van egy éles környezethez képest. Ha itt futtatjuk a tesztet, akkor simán kaphatjuk azt a választ, hogy a terv szekvenciális lekérdezés (a teljes táblázat beolvasása), hiszen a 10 sornyi adatunknál ez egy hatékony stratégia.  
 Így ha ténylegesen tesztelni akarjuk az indexeinket, akkor érdemes olyan mennyiségű és eloszlású tesztadattal dolgozni, amely legalább nagyságrendileg közelít a várható éles használathoz.
 

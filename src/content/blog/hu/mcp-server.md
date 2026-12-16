@@ -3,6 +3,9 @@ title: "MCP szerver"
 description: "Egyre népszerűbb, hogy hozzáférést adunk AI ügynököknek különböző alkalmazásokhoz. Az MCP szerver egy nyílt szabványt (Model Context Protocol) követ, ami standardizálja a kommunikációt az AI alkalmazások és a kapcsolt alkalmazások között. Az elterjedt hasonlat szerint az MCP az AI alkalmazások USB-C portja."
 date: 2026-11-09
 tags: ["backend", "frontend", "security"]
+shareImage:
+  src: "/share/mcp-server.jpg"
+  alt: "Asztalosműhely analógia: a Claude és ChatGPT robotok – CIMD kártyával és ACCESS belépővel – Claude egy szekrényt kér az MCP szerver művezetőtől, a TOOLS tábla alatt a munkások gyalulnak, összeszerelnek és festenek"
 ---
 <figure class="diagram4">
   <img src="/mcp-server-workshop.webp" srcset="/mcp-server-workshop.webp 1x, /mcp-server-workshop-2x.webp 2x" alt="Asztalosműhely analógia: a Claude és ChatGPT robotok – CIMD kártyával és ACCESS belépővel – Claude egy szekrényt kér az MCP szerver művezetőtől, a TOOLS tábla alatt a munkások gyalulnak, összeszerelnek és festenek" width="628" height="785" loading="lazy" />
@@ -13,7 +16,7 @@ tags: ["backend", "frontend", "security"]
 
 ## Mire is jó egy MCP szerver?
 
-Aki olvasta az [előző szösszenetemet](/hu/blog/my-experiences-with-ai) az AI-os kalandjaimmal kapcsolatban vagy csak simán szoftverfejlesztő, annak valószínűleg az elsők között ugrik be, hogy az AI-támogatott fejlesztés során MCP-kkel bővítjük az ügynökök eszköztárát. Ilyenekre példa:
+Aki olvasta az [előző szösszenetemet](/hu/blog/my-experiences-with-ai/) az AI-os kalandjaimmal kapcsolatban vagy csak simán szoftverfejlesztő, annak valószínűleg az elsők között ugrik be, hogy az AI-támogatott fejlesztés során MCP-kkel bővítjük az ügynökök eszköztárát. Ilyenekre példa:
 - Context7 - aminek segítségével az ügynökünk elolvashatja a legfrissebb dokumentációt
 - Playwright - aminek segítségével böngészőben tudja ellenőrizni a frontend változtatásokat
 - GitHub MCP - kapcsolódhat a távoli kódbázishoz és információkat kérhet el a pull requestekről

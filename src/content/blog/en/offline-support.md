@@ -3,10 +3,13 @@ title: "How to handle lost internet connection?"
 description: "If the connection is lost for a brief period of time the web application can only show the browser's offline screen, unless we make sure to provide offline data. In order to do that we need to reach out to service workers and browser stores."
 date: 2026-07-10
 tags: ["frontend", "security"]
+shareImage:
+  src: "/share/offline-support.jpg"
+  alt: "Offline status notification in a mobile app"
 ---
 
 <figure class="diagram2">
-  <img src="/offline.webp" alt="Offline status notification in a mobile app" loading="lazy" />
+  <img src="/offline.webp" alt="Offline status notification in a mobile app" width="754" height="392" loading="lazy" />
   <figcaption>Example of user feedback indicating an offline state</figcaption>
 </figure>
 

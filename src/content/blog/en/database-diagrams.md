@@ -3,12 +3,15 @@ title: "Database Diagrams"
 description: "Designing a database can be extremely useful even for very small projects. ERD (Entity Relationship Diagram) tools make it possible to visually overview tables and their relationships in one place. More advanced tools can even generate documentation or SQL code from the design."
 date: 2026-04-08
 tags: ["backend", "db"]
+shareImage:
+  src: "/share/database-diagrams.jpg"
+  alt: "Example of an entity relationship diagram from the DBSchema application"
 ---
 
 <figure class="diagram2">
   <picture>
-    <source media="(max-width: 600px)" srcset="/diagramDBS_mobile.webp" />
-    <img src="/diagramDBS.webp" alt="Example of an entity relationship diagram from the DBSchema application" loading="lazy" />
+    <source media="(max-width: 600px)" srcset="/diagramDBS_mobile.webp" width="836" height="800" />
+    <img src="/diagramDBS.webp" alt="Example of an entity relationship diagram from the DBSchema application" width="1448" height="836" loading="lazy" />
   </picture>
   <figcaption>Example of an entity relationship diagram from the DBSchema application</figcaption>
 </figure>
@@ -54,8 +57,8 @@ It is fast to work with, but it does not provide database-specific assistance an
 
 <figure class="diagram">
   <picture>
-    <source media="(max-width: 600px)" srcset="/diagram2_mobile.webp" />
-    <img src="/diagram2.webp" alt="Example of an entity relationship diagram from app.diagrams.net (Draw.io)" loading="lazy" />
+    <source media="(max-width: 600px)" srcset="/diagram2_mobile.webp" width="896" height="490" />
+    <img src="/diagram2.webp" alt="Example of an entity relationship diagram from app.diagrams.net (Draw.io)" width="1854" height="1272" loading="lazy" />
   </picture>
   <figcaption>Example of an entity relationship diagram from app.diagrams.net (formerly Draw.io)</figcaption>
 </figure>

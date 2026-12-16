@@ -17,7 +17,9 @@ export type KasszyFeature =
 export type Translation = {
   metaTitle: string;
   tagMetaTitle: string;
+  tagMetaDescription: string;
   metaDescription: string;
+  shareImageAlt: string;
   nav: {
     blog: string;
     about: string;

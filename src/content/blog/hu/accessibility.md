@@ -28,7 +28,7 @@ A Mac gépeken alapból elérhető a __VoiceOver__ alkalmazás, amit elindítva 
 ### Rendering tab of Chrome developer tools
  Ha nem tudod, hogy hozd elő, "Command + Shift + P"-vel rákereshetsz a _rendering_ kifejezésre. Itt például az _Emulate vision deficiencies_ rész segítségével meg tudod nézni, hogy milyen típusú látási nehézségnél, hogyan néz ki az oldalad. A Chrome-ban van egy Accessibility fül is, ami szintén hasznos lehet.
 <figure class="diagram4">
-  <img src="/devtools_rendering.webp" alt="Chrome dev tools rendering" loading="lazy" />
+  <img src="/devtools_rendering.webp" alt="Chrome dev tools rendering" width="1040" height="344" loading="lazy" />
 </figure>
 
 <br>

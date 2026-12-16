@@ -3,11 +3,14 @@ title: "Adatbázis diagramok"
 description: "Az adatbázis megtervezése még az egészen kis projektek esetében is kifejezetten hasznos. Az ERD (Entity Relationship Diagrams) készítő eszközök lehetővé teszik, hogy vizuálisan egy térben át tudjuk tekinteni a táblázatainkat és azok kapcsolatait. Komplexebb programok pedig dokumentációt vagy akár SQL kódot is generálnak belőle."
 date: 2026-04-08
 tags: ["backend", "db"]
+shareImage:
+  src: "/share/database-diagrams.jpg"
+  alt: "Entity relationship diagram példa a DBSchema applikációból"
 ---
 <figure class="diagram">
   <picture>
-    <source media="(max-width: 600px)" srcset="/diagramDBS_mobile.webp" />
-    <img src="/diagramDBS.webp" alt="Entity relationship diagram példa a DBSchema applikációból" loading="lazy"/>
+    <source media="(max-width: 600px)" srcset="/diagramDBS_mobile.webp" width="836" height="800" />
+    <img src="/diagramDBS.webp" alt="Entity relationship diagram példa a DBSchema applikációból" width="1448" height="836" loading="lazy"/>
   </picture>
   <figcaption>Entitáskapcsolati diagram példa a DBSchema applikációból</figcaption>
 </figure>
@@ -48,8 +51,8 @@ Nagyon sokféle eszköz érhető már el, amelyek különböznek komplexitásukb
 Népszerű eszköz a draw.io, mivel ingyenes és könnyen integrálható dokumentációt szolgáló szoftverekbe (pl. Confluence). Előre definiált formákat kínál, amelyek folyamatábrák gyors elkészítését segítik. Adatbázis specifikusak a "Entity Relation" elemek, amelyek ERD építésére használhatóak. Gyorsan lehet velük dolgozni, de nem tartalmaznak adatbázis specifikus segítséget és nem is lehet a végeredményt SQL-ként exportálni. Szintén hátrány lehet néhány esetben, hogy online eszközről van szó. Így kisebb a kontroll az adatbiztonság fölött, mint egy letölthető, offline eszköz esetében.  
 <figure class="diagram2">
   <picture>
-    <source media="(max-width: 600px)" srcset="/diagram2_mobile.webp" />
-    <img src="/diagram2.webp" alt="Entity relationship diagram példa az app.diagrams.net-ről (Draw.io)" loading="lazy" />
+    <source media="(max-width: 600px)" srcset="/diagram2_mobile.webp" width="896" height="490" />
+    <img src="/diagram2.webp" alt="Entity relationship diagram példa az app.diagrams.net-ről (Draw.io)" width="1854" height="1272" loading="lazy" />
   </picture>
   <figcaption>Entitáskapcsolati diagram példa a app.diagrams.net-ről (korábban Draw.io)</figcaption>
 </figure>

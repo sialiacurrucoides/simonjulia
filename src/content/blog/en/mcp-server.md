@@ -3,6 +3,9 @@ title: "MCP server"
 description: "Giving AI agents access to various applications is becoming more and more popular. An MCP server follows an open standard (Model Context Protocol) that standardizes communication between AI applications and the applications they connect to. As the popular analogy goes, MCP is the USB-C port of AI applications."
 date: 2026-11-09
 tags: ["backend", "frontend", "security"]
+shareImage:
+  src: "/share/mcp-server.jpg"
+  alt: "Furniture workshop analogy: Claude and ChatGPT robots, holding a CIMD card and an ACCESS badge, ask the MCP server foreman to build a cupboard, while workers under the TOOLS sign plane, assemble and paint it"
 ---
 <figure class="diagram4">
   <img src="/mcp-server-workshop.webp" srcset="/mcp-server-workshop.webp 1x, /mcp-server-workshop-2x.webp 2x" alt="Furniture workshop analogy: Claude and ChatGPT robots, holding a CIMD card and an ACCESS badge, ask the MCP server foreman to build a cupboard, while workers under the TOOLS sign plane, assemble and paint it" width="628" height="785" loading="lazy" />
@@ -13,7 +16,7 @@ tags: ["backend", "frontend", "security"]
 
 ## What is an MCP server good for?
 
-If you've read my [previous piece](/en/blog/my-experiences-with-ai) about my adventures with AI, or you're simply a software developer, one of the first things that probably comes to mind is that in AI-assisted development we use MCPs to extend our agents' toolkit. For example:
+If you've read my [previous piece](/en/blog/my-experiences-with-ai/) about my adventures with AI, or you're simply a software developer, one of the first things that probably comes to mind is that in AI-assisted development we use MCPs to extend our agents' toolkit. For example:
 - Context7 - lets our agent read the latest documentation
 - Playwright - lets it check frontend changes in a browser
 - GitHub MCP - lets it connect to the remote codebase and request information about pull requests

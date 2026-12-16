@@ -3,6 +3,9 @@ title: "Háttérfolyamatok"
 description: "Vannak feladatok, amelyeket nem feltétlenül tudunk vagy akarunk azonnal elvégezni, ehelyett végrehajtásra jelöljük meg. Ez lehet egy időzített feladat, például hogy időközönként készítsünk biztonsági másolatot. Lehet azonban egy olyan feladat, amit szeretnénk, ha azonnal végrehajtódna, de fizikai korlátokba ütközünk és csak úgy tudjuk biztosítani a mindenkori megbízható kivitelezést, ha beállítjuk egy sorba, ahonnan kapacitásuk függvényében kiolvassák a végrehajtók. Ez utóbbi egy központi elv a modern elosztott architektúráknál."
 date: 2026-10-09
 tags: ["backend", "DevOps"]
+shareImage:
+  src: "/share/background-work.jpg"
+  alt: "A Kafka mint étterem: a vendégek egy malac pincérnél rendelnek, a rendelések pedig témákra és partíciókra osztva a táblán maradnak"
 ---
 <figure class="diagram4">
   <img src="/scheduled-jobs-restaurant-1.webp" alt="Események kezelése eltérő léptékben (Kafka, RabbitMQ, BullMQ, NestJS Schedule)" width="719" height="2186" loading="lazy" />

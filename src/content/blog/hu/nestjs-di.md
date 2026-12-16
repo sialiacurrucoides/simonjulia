@@ -3,6 +3,9 @@ title: "NestJS Függőséginjektálás"
 description: "A NestJS nagy előnye, hogy egy jól meghatározott struktúrát biztosít a backendünkhöz. Az átláthatóság és hatékonyság biztosításának egyik kiemelt eszköze a függőség injektálás. Ez azt jelenti, hogy nem szükséges a felhasználás helyén inicializálni egy függőséget, elég jelezni, hogy kell, és a NestJS biztosítja annak elérhetőségét."
 date: 2026-08-20
 tags: ["backend"]
+shareImage:
+  src: "/share/nestjs-di.jpg"
+  alt: "A NestJS feliratú szakács egy UserService feliratú edényt önt a DI Container feliratú üstbe, miközben a TypeScript metaadat-receptkönyvet olvassa, és a UserController csenget érte"
 ---
 
 <figure class="diagram3">

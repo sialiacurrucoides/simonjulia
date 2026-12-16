@@ -3,6 +3,9 @@ title: "Monitoring with Grafana"
 description: "Ideally, we want to be notified of a potential crash or slowdown before user complaints come in. With Grafana, we can visualize our data collected from various sources and set up notifications for critical changes."
 date: 2026-08-08
 tags: ["backend", "DevOps"]
+shareImage:
+  src: "/share/grafana.jpg"
+  alt: "Grafana panels"
 ---
 
 <figure class="diagram3 grafanaDiagram">

@@ -3,6 +3,9 @@ title: "Background Processes"
 description: "There are tasks we cannot or do not necessarily want to carry out immediately, so we mark them for execution instead. This might be a scheduled task, such as creating backups at regular intervals. But it might also be something we would like to execute immediately, only to run into physical limits. To keep execution reliable, we put it in a queue, where workers pick it up as their capacity allows. This is a central principle in modern distributed architectures."
 date: 2026-10-09
 tags: ["backend", "DevOps"]
+shareImage:
+  src: "/share/background-work.jpg"
+  alt: "Kafka as a restaurant: guests order from a pig waiter, and the orders stay on an order log board split into topics and partitions"
 ---
 
 <figure class="diagram4">

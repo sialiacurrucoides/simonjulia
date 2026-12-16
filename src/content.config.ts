@@ -8,7 +8,13 @@ const blogSchema = z.object({
   description: z.string(),
   date: z.coerce.date(),
   updated: z.coerce.date().optional(),
-  tags: z.array(z.string())
+  tags: z.array(z.string()),
+  // 1200x630 JPG or PNG in public/, shown when the post is shared on social media.
+  // Posts without one get the default share image.
+  shareImage: z.object({
+    src: z.string().startsWith("/"),
+    alt: z.string(),
+  }).optional()
 });
 
 const blog = defineCollection({

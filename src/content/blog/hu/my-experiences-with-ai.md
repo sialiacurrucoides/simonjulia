@@ -1,8 +1,11 @@
 ---
 title: "Tapasztalataim az AI-jal"
-description: ""
+description: "Hogyan jutottam el az alkalmi ChatGPT-kérdésektől a Claude Code-dal való fejlesztésig: beállítások, bevált eszközök, és ami a munkámban megváltozott."
 date: 2026-10-24
 tags: ["backend", "frontend", "DevOps", "security"]
+shareImage:
+  src: "/share/my-experiences-with-ai.jpg"
+  alt: "AI csapatom"
 ---
 <figure class="diagram4">
   <img src="/ai-team.webp" srcset="/ai-team.webp 1x, /ai-team-2x.webp 2x" alt="AI csapatom" width="628" height="785" loading="lazy" />

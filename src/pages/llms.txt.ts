@@ -17,7 +17,7 @@ export const GET: APIRoute = async ({ site }) => {
       .map((post) => {
         const slug = post.id.split('/')[1];
         const description = post.data.description.replace(/\s+/g, ' ').trim();
-        const link = `- [${post.data.title}](${url(`/${lang}/blog/${slug}`)})`;
+        const link = `- [${post.data.title}](${url(`/${lang}/blog/${slug}/`)})`;
         return description ? `${link}: ${description}` : link;
       })
       .join('\n');
@@ -25,13 +25,13 @@ export const GET: APIRoute = async ({ site }) => {
   const body = `\
 # ${getLang('en').author.name}
 
-> ${getLang('en').metaDescription} Articles on web development, databases, security and AI, plus portfolio projects. Every page is available in English (/en/) and Hungarian (/hu/).
+> ${getLang('en').metaDescription} Every page is available in English (/en/) and Hungarian (/hu/).
 
 ## Pages
 
 - [Home (English)](${url('/en/')}): blog index, about me and projects
 - [Home (Hungarian)](${url('/hu/')}): the same in Hungarian
-- [PostgreSQL quiz](${url('/en/sql-quiz')}): interactive quiz at beginner, intermediate and expert levels
+- [PostgreSQL quiz](${url('/en/sql-quiz/')}): interactive quiz at beginner, intermediate and expert levels
 - [Kasszy](https://kasszy.com/en): personal budgeting and household app built by the author
 
 ## Blog (English)

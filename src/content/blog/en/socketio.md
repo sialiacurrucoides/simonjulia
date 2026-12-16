@@ -3,11 +3,14 @@ title: "Real-Time Notifications"
 description: "HTTP communication follows a request-response model. The client only receives new data after sending another request to the server. As a result, continuously tracking state changes often requires polling or a similar technique. WebSocket was designed to solve this problem by allowing a connection to remain open for a long time. In practice, Socket.IO is often the tool we use because it provides solutions to many problems that WebSocket alone does not address."
 date: 2026-07-24
 tags: ["frontend", "backend"]
+shareImage:
+  src: "/share/socketio_en.jpg"
+  alt: "Data flow over an open connection"
 ---
 
 <figure class="diagram3">
   <picture>
-    <source media="(max-width: 600px)" srcset="/socketio_en_mobile.svg" />
+    <source media="(max-width: 600px)" srcset="/socketio_en_mobile.svg" width="320" height="1090" />
     <img src="/socketio_en.svg" alt="Data flow over an open connection" width="900" height="630" loading="lazy" />
   </picture>
   <figcaption>Data flow over an open connection</figcaption>
@@ -61,7 +64,7 @@ Of course, you could implement these features yourself. But why reinvent the whe
 
 <figure class="diagram3">
   <picture>
-    <source media="(max-width: 600px)" srcset="/socketio-handshake_en_mobile.svg" />
+    <source media="(max-width: 600px)" srcset="/socketio-handshake_en_mobile.svg" width="320" height="480" />
     <img src="/socketio-handshake_en.svg" alt="HTTP handshake followed by a WebSocket upgrade, or long-polling if the upgrade fails" width="900" height="420" loading="lazy" />
   </picture>
   <figcaption>HTTP handshake → WebSocket upgrade (or long-polling if the upgrade fails)</figcaption>

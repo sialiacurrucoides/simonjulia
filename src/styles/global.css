@@ -93,28 +93,29 @@ h4 {
   font-size: 16px;
 }
 
+/* Full width with object-fit, not width: auto: an image with an auto width takes
+   no space until it loads, so the text below it would jump. */
+.diagram img, .diagram2 img, .diagram3 img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
 .diagram, .diagram2, .diagram4 {
   text-align: center;
   margin-top: 1rem;
 }
 
 .diagram img {
-  max-width: 100%;
   max-height: 260px;
-  width: auto;
 }
 
 .diagram2 img {
-  max-width: 100%;
   max-height: 280px;
-  width: auto;
 }
 
 .diagram3 img {
-  max-width: 100%;
   max-height: 360px;
-  width: auto;
-  height: auto;
 }
 
 .diagram4 img {
@@ -125,8 +126,6 @@ h4 {
 @media screen and (max-width: 600px) {
   .diagram3 img {
     max-height: none;
-    width: 100%;
-    height: auto;
   }
 }
 
