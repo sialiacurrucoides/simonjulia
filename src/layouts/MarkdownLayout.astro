@@ -75,6 +75,12 @@ const isoDate = (value: Date) => value.toISOString().slice(0, 10);
     display: block;
   }
 
+  /* A small gap below post headings, less than the space above them, so each heading
+     reads as the start of the section it introduces. em scales it with the heading size. */
+  .content :global(:is(h2, h3, h4)) {
+    margin-bottom: 0.5em;
+  }
+
   .content figure {
     margin: 1.5rem 0;
     padding: 0;

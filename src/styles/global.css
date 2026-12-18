@@ -81,6 +81,26 @@ h1 {
   margin-bottom: 1rem;
 }
 
+/* The fixed 1.8rem from * is shorter than large heading text, so wrapped lines touched.
+   Unitless values scale with each heading's font size; balance evens out multi-line titles. */
+h1, h2, h3, h4 {
+  line-height: 1.3;
+  text-wrap: balance;
+}
+
+h1 {
+  line-height: 1.2;
+}
+
+:is(h1, h2, h3, h4) * {
+  line-height: inherit;
+}
+
+/* OpenDyslexic has tall letterforms and needs more room between lines. */
+body.dyslexic :is(h1, h2, h3, h4) {
+  line-height: 1.4;
+}
+
 h2 {
   font-size: 20px;
 }
@@ -186,6 +206,39 @@ h4 {
   .table-scroll :is(th, td) {
     padding-right: 0.5rem;
     font-size: 0.9rem;
+  }
+}
+
+/* Add to .table-scroll for tables with sentences in the cells. A minimum width
+   makes the table scroll sideways on phones instead of squeezing each cell to a
+   word or two; the first column (the row labels) stays in place while scrolling. */
+.text-table table {
+  min-width: 40rem;
+}
+
+.text-table :is(th, td) {
+  padding: 0.75rem 1.25rem 0.75rem 0;
+  line-height: 1.45;
+  vertical-align: top;
+  border-bottom: 1px solid var(--soft-white);
+}
+
+.text-table th {
+  vertical-align: bottom;
+  border-bottom: 2px solid var(--main-bg-color);
+}
+
+.text-table :is(th, td):first-child {
+  position: sticky;
+  left: 0;
+  min-width: 7rem;
+  font-weight: 700;
+  background: var(--light-bg);
+}
+
+@media screen and (max-width: 600px) {
+  .text-table :is(th, td) {
+    padding-right: 1rem;
   }
 }
 

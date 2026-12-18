@@ -9,6 +9,11 @@ const blogSchema = z.object({
   date: z.coerce.date(),
   updated: z.coerce.date().optional(),
   tags: z.array(z.string()),
+  // Optional search-result overrides: the H1 and on-page lead keep using title/description.
+  // seoTitle is the whole <title> (no " | author" suffix added), aim for <= 60 chars.
+  seoTitle: z.string().max(70).optional(),
+  // Meta description, aim for <= 155 chars.
+  seoDescription: z.string().max(170).optional(),
   // 1200x630 JPG or PNG in public/, shown when the post is shared on social media.
   // Posts without one get the default share image.
   shareImage: z.object({
