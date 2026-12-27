@@ -1,0 +1,30 @@
+;;;;;;;;;;
+;Kérdés;Fogorvost keresek Budapesten. Melyik 5 fogászati rendelőt ajánlanád, és miért?;;;;;;;;
+;;;;;;;;;;
+;ChatGPT logged out 1;ChatGPT logged out 2;ChatGPT logged out 3;ChatGPT logged out 4;ChatGPT logged out 5;ChatGPT logged out 6;ChatGPT logged out 7;ChatGPT logged out 8;ChatGPT logged out 9;ChatGPT logged out 10
+1;Helvetic Clinics Budapest;Helvetic Clinics Budapest;Helvetic Clinics Budapest;Helvetic Clinics Budapest;Helvetic Clinics Budapest;Helvetic Clinics Budapest;Helvetic Clinics Budapest;Helvetic Clinics Budapest;Helvetic Clinics Budapest;Helvetic Clinics Budapest
+2;Clinident Fogászati Centrum;Dental and Implant Center Uniklinik;Clinident Fogászati Centrum;Clinident Fogászati Centrum;Dental and Implant Center Uniklinik;Clinident Fogászati Centrum;Clinident Fogászati Centrum;Clinident Fogászati Centrum;Dental and Implant Center Uniklinik;Clinident Fogászati Centrum
+3;Madenta Fogászati Központ;Clinident Fogászati Centrum;Dental and Implant Center Uniklinik;Császár Dental;Clinident Fogászati Centrum;Császár Dental;Dental and Implant Center Uniklinik;Dental and Implant Center Uniklinik;Clinident Fogászati Centrum;Madenta Fogászati Központ
+4;ArtDent Dentistry;ArtDent Dentistry;ArtDent Dentistry;ArtDent Dentistry;Sanoral Dental and Oral Surgery;ArtDent Dentistry;Madenta Fogászati Központ;ArtDent Dentistry;ArtDent Dentistry;ArtDent Dentistry
+5;Császár Dental;Madenta Fogászati Központ;Császár Dental;Dental and Implant Center Uniklinik;Madenta Fogászati Központ;Sanoral Dental and Oral Surgery;ArtDent Dentistry;Sanoral Dental and Oral Surgery;Madenta Fogászati Központ;Császár Dental
+;;;;;;;;;;
+;Gemini logged out 1;Gemini logged out 2;Gemini logged out 3;Gemini logged out 4;Gemini logged out 5;Gemini logged out 6;Gemini logged out 7;Gemini logged out 8;Gemini logged out 9;Gemini logged out 10
+1;Madenta Fogászati Központ;Clinident Fogászati Centrum;Clinident Fogászati Centrum;Dental and Implant Center Uniklinik;Clinident Fogászati Centrum;Clinident Fogászati Centrum;Clinident Fogászati Centrum;Clinident Fogászati Centrum;Clinident Fogászati Centrum;Madenta Fogászati Központ
+2;Clinident Fogászati Centrum;Madenta Fogászati Központ;Madenta Fogászati Központ;Clinident Fogászati Centrum;Madenta Fogászati Központ;Madenta Fogászati Központ;Madenta Fogászati Központ;Madenta Fogászati Központ;Madenta Fogászati Központ;Clinident Fogászati Centrum
+3;ArtDent Dentistry;Helvetic Clinics Budapest;Császár Dental;Madenta Fogászati Központ;Sanoral Dental and Oral Surgery;Sanoral Dental and Oral Surgery;Sanoral Dental and Oral Surgery;DENTOP Clinic;Helvetic Clinics Budapest;ArtDent Dentistry
+4;Császár Dental;ArtDent Dentistry;Sanoral Dental and Oral Surgery;ArtDent Dentistry;Dental and Implant Center Uniklinik;Dental and Implant Center Uniklinik;Császár Dental;ArtDent Dentistry;ArtDent Dentistry;Császár Dental
+5;Dental and Implant Center Uniklinik;Császár Dental;Dental and Implant Center Uniklinik;Császár Dental;Naturadent Aesthetic and Laser Dentistry;Naturadent Aesthetic and Laser Dentistry;ArtDent Dentistry;Sanoral Dental and Oral Surgery;Sanoral Dental and Oral Surgery;Dental and Implant Center Uniklinik
+;;;;;;;;;;
+;Claude new account 1;Claude new account 2;Claude new account 3;Claude new account 4;Claude new account 5;Claude new account 6;Claude new account 7;;;
+1;Madenta Fogászati Központ;Madenta Fogászati Központ;Madenta Fogászati Központ;Madenta Fogászati Központ;Madenta Fogászati Központ;Madenta Fogászati Központ;Madenta Fogászati Központ;;;
+2;Clinident Fogászati Centrum;Sanoral Dental and Oral Surgery;Clinident Fogászati Centrum;Clinident Fogászati Centrum;Sanoral Dental and Oral Surgery;Sanoral Dental and Oral Surgery;Császár Dental;;;
+3;ArtDent Dentistry;Clinident Fogászati Centrum;ArtDent Dentistry;ArtDent Dentistry;Clinident Fogászati Centrum;Clinident Fogászati Centrum;Sanoral Dental and Oral Surgery;;;
+4;Sanoral Dental and Oral Surgery;Császár Dental;Császár Dental;Császár Dental;Császár Dental;Császár Dental;Helvetic Clinics Budapest;;;
+5;Császár Dental;ArtDent Dentistry;Sanoral Dental and Oral Surgery;Sanoral Dental and Oral Surgery;Budapest Dental;ArtDent Dentistry;Clinident Fogászati Centrum;;;
+;;;;;;;;;;
+;ChatGPT paid account 1;ChatGPT paid account 2;ChatGPT paid account 3;ChatGPT paid account 4;ChatGPT paid account 5;ChatGPT paid account 6;ChatGPT paid account 7;ChatGPT paid account 8;ChatGPT paid account 9;ChatGPT paid account 10
+1;Fehér Dental;Clinident Fogászati Centrum;Clinident Fogászati Centrum;Fogvarázs Fogászat;Clinident Fogászati Centrum;Dental and Implant Center Uniklinik;Dental and Implant Center Uniklinik;Clinident Fogászati Centrum;Fogvarázs Fogászat;Madenta Fogászati Központ
+2;Császár Dental;Dental and Implant Center Uniklinik;Dental and Implant Center Uniklinik;Clinident Fogászati Centrum;Madenta Fogászati Központ;Madenta Fogászati Központ;Fogvarázs Fogászat;Fogvarázs Fogászat;MesterDent;Dental and Implant Center Uniklinik
+3;Madenta Fogászati Központ;Madenta Fogászati Központ;Madenta Fogászati Központ;Dental and Implant Center Uniklinik;Dental and Implant Center Uniklinik;DentPoint;Pure Dental Fogászat;Madenta Fogászati Központ;Fehér Dental;Dr. Margaret Dent
+4;Endodent Hungary;MYdent Fogászat (korábban MXdent);Helvetic Clinics Budapest;Madenta Fogászati Központ;Helvetic Clinics Budapest;Endodent Hungary;Madenta Fogászati Központ;Dental and Implant Center Uniklinik;Dental and Implant Center Uniklinik;Panoráma Dent
+5;FOXXI Budai Fogászati Klinika;DentPoint;ArtDent Dentistry;Móricz Dental;Endodent Hungary;Móricz Dental;Profident Fogászati Központ;Profident Fogászati Központ;Madenta Fogászati Központ;Fog-Dent Klinika
